@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#28320F"/>
+      <stop offset="1" stop-color="#4F6420"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#B8D37A" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#B8D37A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="220" cy="690" r="320" fill="url(#glow)"/>
+  <circle cx="180" cy="650" r="210" fill="none" stroke="#B8D37A" stroke-opacity="0.16" stroke-width="2"/>
+  <circle cx="60" cy="760" r="170" fill="#B8D37A" opacity="0.06"/>
+  <rect x="72" y="64" width="1056" height="672" rx="42" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+  
+  <g transform="translate(96 96)">
+    <circle cx="0" cy="0" r="30" fill="#E8C15A"/>
+    <path d="M-19 -2 L0 -12 L19 -2 L0 8 Z" fill="#123D28"/>
+    <path d="M-11 3 V13 C-11 17 11 17 11 13 V3" fill="none" stroke="#123D28" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="144" y="88" fill="#FFFFFF" fill-opacity="0.72" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="4">HACHALU SECONDARY</text>
+  <text x="1128" y="90" text-anchor="end" fill="#E8C15A" fill-opacity="0.9" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">DEMO ARTWORK</text>
+  <g transform="translate(600 382) scale(-1 1)">
+    
+    <g>
+      <rect x="-178" y="-138" width="356" height="206" rx="20" fill="none" stroke="#E8C15A" stroke-width="10" opacity="0.95"/>
+      <rect x="-178" y="-138" width="356" height="206" rx="20" fill="#E8C15A" opacity="0.08"/>
+      <path d="M-126 -78 H118 M-126 -28 H72 M-126 22 H96" stroke="#E8C15A" stroke-width="9" opacity="0.55" stroke-linecap="round"/>
+      <path d="M-232 118 H232" stroke="#E8C15A" stroke-width="10" stroke-linecap="round" opacity="0.6"/>
+      <path d="M-158 118 l-24 70 M158 118 l24 70" stroke="#E8C15A" stroke-width="9" stroke-linecap="round" opacity="0.5"/>
+      <rect x="-74" y="58" width="148" height="30" rx="8" fill="#E8C15A" opacity="0.75"/>
+      <rect x="-58" y="32" width="116" height="26" rx="8" fill="#E8C15A" opacity="0.4"/>
+    </g>
+  </g>
+  <g>
+    <rect x="96" y="664" width="324" height="54" rx="27" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="124" y="698" fill="#FFFFFF" fill-opacity="0.92" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="1.5">CLASSROOM ACTIVITIES</text>
+  </g>
+</svg>

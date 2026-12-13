@@ -1,0 +1,1515 @@
+{
+  "nav": {
+    "home": "Mana",
+    "about": "Waa'ee Keenya",
+    "academics": "Barnoota",
+    "admissions": "Galmee",
+    "news": "Oduu fi Taateewwan",
+    "gallery": "Suuraa",
+    "contact": "Nu Qunnamaa",
+    "more": "Dabalata",
+    "faq": "Gaaffii fi Deebii",
+    "resources": "Qabeenya",
+    "calendar": "Kalendarii",
+    "studentLife": "Jireenya Barattootaa",
+    "privacy": "Imaammata Dhuunfaa",
+    "login": "Seeni",
+    "menu": "Baafata",
+    "close": "Cufi"
+  },
+  "common": {
+    "language": "Afaan",
+    "readMore": "Dabalataan Dubbisi",
+    "viewAll": "Hunda Ilaali",
+    "learnMore": "Dabalataan Beeki",
+    "contactUs": "Nu Qunnamaa",
+    "backHome": "Gara Manaa Deebi'i",
+    "search": "Barbaadi",
+    "demo": "Qabiyyee agarsiisaa",
+    "demoContent": "Qabiyyeen kun agarsiisaaf qofa.",
+    "comingSoon": "Dhiyootti dhufa",
+    "download": "Buusi",
+    "notAvailable": "Hin jiru",
+    "all": "Hunda",
+    "noResults": "Bu'aan hin argamne",
+    "close": "Cufi",
+    "previous": "Duraa",
+    "next": "Itti aanu",
+    "backToTop": "Gara oli deebi'i",
+    "pending": "Eegaa jira",
+    "toBeConfirmed": "Mirkanaa'uuf jira",
+    "demoArticle": "Barruu agarsiisaa",
+    "demoEvent": "Taatee agarsiisaa",
+    "demoArtwork": "Fakkii agarsiisaa",
+    "schoolOffice": "Waajjira Mana Barumsaa",
+    "officialInfoPending": "Odeeffannoon mootummaa ni dhiyaata.",
+    "requiredField": "Barbaachisa"
+  },
+  "a11y": {
+    "primaryNavigation": "Baafata ijoo",
+    "mobileNavigation": "Baafata mobaayilaa",
+    "breadcrumb": "Daandii qajeelfamaa",
+    "schoolHome": "Fuula duraa Hachalu Secondary School",
+    "mainNavigation": "Baafata guddaa"
+  },
+  "site": {
+    "location": "Buusaa, Itoophiyaa",
+    "grades": "Kutaa 9–12",
+    "phonePending": "Lakkoofsi bilbilaa dabalama",
+    "emailPending": "Teessoon imeelii dabalama",
+    "officeHoursPending": "Sa'aatiin waajjiraa mirkanaa'uu qaba",
+    "socialPending": "Geessituun mootummaa dabalama",
+    "tagline": "Kaayyoo barnootaan"
+  },
+  "seo": {
+    "siteName": "Hachalu Secondary School",
+    "home": {
+      "title": "Hachalu Secondary School | Buusaa, Itoophiyaa",
+      "description": "Weebsaayitii mootummaa Hachalu Secondary School kan Buusaa, Itoophiyaa. Barnoota, galmee, oduu, suuraa, qabeenya fi jireenya barattootaa ilaalaa."
+    },
+    "about": {
+      "title": "Waa'ee Mana Barumsaa | Hachalu Secondary School",
+      "description": "Waa'ee Hachalu Secondary School kan Buusaa, Itoophiyaa beeki: kaayyoo barnootaa, duudhaa, hoogganummaa fi iddoo barnootaa."
+    },
+    "academics": {
+      "title": "Barnoota | Hachalu Secondary School",
+      "description": "Sirna barnootaa sadarkaa lammaffaa Hachalu Secondary School ilaalaa, bu'uura Kutaa 9 irraa hanga qophii qormaata Kutaa 12."
+    },
+    "admissions": {
+      "title": "Galmee | Hachalu Secondary School",
+      "description": "Qajeelfama galmee maatii Hachalu Secondary School kan Buusaa, Itoophiyaa. Guyyaa fi ulaagaaleen mootummaa waajjira mana barumsaatiin mirkanaa'u."
+    },
+    "news": {
+      "title": "Oduu fi Taateewwan | Hachalu Secondary School",
+      "description": "Oduu, beeksisa fi taateewwan dhufan Hachalu Secondary School. Barruuleen agarsiisaa ifatti ibsamaniiru."
+    },
+    "newsArticle": {
+      "title": "{{title}} | Hachalu Secondary School",
+      "description": "{{excerpt}}"
+    },
+    "gallery": {
+      "title": "Suuraa | Hachalu Secondary School",
+      "description": "Suuraa sochiiwwan, daree barnootaa, ispoortii, aadaa, taateewwan fi naannoo mana barumsaa Hachalu Secondary School."
+    },
+    "contact": {
+      "title": "Nu Qunnamaa | Hachalu Secondary School",
+      "description": "Waajjira Hachalu Secondary School kan Buusaa, Itoophiyaa qunnamaa. Bilbila, imeelii fi sa'aatii waajjiraa mirkanaa'uuf jiru."
+    },
+    "faq": {
+      "title": "Gaaffii fi Deebii | Hachalu Secondary School",
+      "description": "Deebii gaaffiiwwan barnoota, galmee, jireenya barattootaa fi weebsaayitii kanaa."
+    },
+    "resources": {
+      "title": "Buusaa fi Qabeenya | Hachalu Secondary School",
+      "description": "Galmee, qabeenya barattootaa, meeshaa barnootaa fi unkaalee mana barumsaa hawaasa Hachalu Secondary School."
+    },
+    "calendar": {
+      "title": "Kalendarii Mana Barumsaa | Hachalu Secondary School",
+      "description": "Kalendarii agarsiisaa ji'a ji'aan Hachalu Secondary School. Guyyaan mootummaa waajjira mana barumsaatiin mirkanaa'a."
+    },
+    "studentLife": {
+      "title": "Jireenya Barattootaa | Hachalu Secondary School",
+      "description": "Sochiiwwan, ispoortii, kilabii, aadaa fi jireenya hawaasa Hachalu Secondary School."
+    },
+    "privacy": {
+      "title": "Imaammata Dhuunfaa | Hachalu Secondary School",
+      "description": "Imaammata dhuunfaa yaaduma weebsaayitii Hachalu Secondary School."
+    },
+    "login": {
+      "title": "Seeni | Hachalu Secondary School",
+      "description": "Fuula seenaa portalii mana barumsaa hawaasa Hachalu Secondary School."
+    },
+    "notFound": {
+      "title": "Fuulni Hin Argamne | Hachalu Secondary School",
+      "description": "Fuulli isin barbaaddan hin argamne."
+    }
+  },
+  "footer": {
+    "quickLinks": "Geessituu Saffisaa",
+    "explore": "Sakatta'i",
+    "academics": "Barnoota",
+    "contactUs": "Nu Qunnamaa",
+    "rights": "Mirgi seeraan eegamaa dha.",
+    "tagline": "Barnootaa fi hawaasaaf qophaa'e.",
+    "privacyPolicy": "Imaammata Dhuunfaa",
+    "admissionInfo": "Odeeffannoo Galmee",
+    "academicCalendar": "Kalendarii Barnootaa",
+    "learningResources": "Qabeenya Barnootaa",
+    "officeHours": "Sa'aatii waajjiraa mirkanaa'uu qaba",
+    "socialNote": "Geessituun alaa yeroo dhiyootti dabalama.",
+    "welcome": "Baga gara Hachalu Secondary School dhuftan. Weebsaayitiin keenya barattoota, maatii, barsiisota fi hawaasa bal'aa walitti hidha."
+  },
+  "home": {
+    "heroEyebrow": "Baga Gara Mana Barumsaatti Dhuftan",
+    "heroTitleLine1": "Beekumsa Ijaaruu,",
+    "heroTitleLine2": "Fuuldura Jajjabeessuu.",
+    "heroDescription": "Baga gara Hachalu Secondary School dhuftan. Nuti barattoota barnoota, guddina dhuunfaa, naamusaa fi duudhaa gaariin deeggaruuf kutannoo qabna.",
+    "heroPrimary": "Mana Barumsaa Keenya Beeki",
+    "heroSecondary": "Barnoota Ilaali",
+    "heroGrades": "Kutaa 9–12",
+    "aboutEyebrow": "Waa'ee Hachalu",
+    "aboutTitle": "Barnoota Carraa Uumtu",
+    "aboutP1": "Hachalu Secondary School Buusaa, Itoophiyaa keessa jira. Mana barumsaan barattoota Kutaa 9–12 tajaajila; guddina barnootaa, hawaasummaa fi dhuunfaa isaanii ni deeggara.",
+    "aboutP2": "Barnootni dargaggoonni beekumsa, dandeettii fi duudhaa hawaasa isaanii fi hawaasa bal'aaf gumaachuuf barbaachisu akka ijaaran gargaara jedhnee amanna.",
+    "aboutLink": "Waa'ee Keenya Dabalataan Dubbisi",
+    "aboutCardTitle": "Wajjin Barachuu",
+    "aboutCardSubtitle": "Beekumsa, Amala fi Adeemsa",
+    "highlightsEyebrow": "Barnootni Maaliif Barbaachisa",
+    "highlightsTitle": "Kutannoo Barnootaa Keenya",
+    "highlightsDescription": "Naannoo barnootaa milkaa'ina barnootaa fi guddina dhuunfaa deeggaru uumuuf kaayyoo qabna.",
+    "highlights": [
+      {
+        "title": "Barnoota Qulqulluu",
+        "description": "Barattoota beekumsa, dandeettii hojii fi yaada of danda'e horachuuf deeggaruu."
+      },
+      {
+        "title": "Guddina Barattootaa",
+        "description": "Of amanuu, naamusaa, hojii garee fi guddina dhuunfaa gaarii jajjabeessuu."
+      },
+      {
+        "title": "Guddina Barnootaa",
+        "description": "Kutannoo barachuuf, milkaa'inaaf fi fooyya'iinsa itti fufiinsa qabu jajjabeessuu."
+      },
+      {
+        "title": "Walta'iinsa Hawaasaa",
+        "description": "Barattoota, barsiisota, maatii fi hawaasa gidduu tumsa ijaaruu."
+      }
+    ],
+    "gradesEyebrow": "Sirna Barnootaa",
+    "gradesTitle": "Sadarkaa Barnootaa Keenya",
+    "gradesDescription": "Hachalu Secondary School barattoota sadarkaa barnootaa lammaffaa afur keessatti tajaajila.",
+    "grades": [
+      {
+        "grade": "Kutaa 9",
+        "description": "Bu'uura cima barnoota sadarkaa lammaffaaf ijaaruu."
+      },
+      {
+        "grade": "Kutaa 10",
+        "description": "Beekumsa guddisuu fi sadarkaa barnootaa itti aanuuf qophaa'uu."
+      },
+      {
+        "grade": "Kutaa 11",
+        "description": "Beekumsa gosa barnootaa fi dandeettii barnootaa cimsuu."
+      },
+      {
+        "grade": "Kutaa 12",
+        "description": "Qormaata biyoolessaa fi carraa fuulduraaf qophaa'uu."
+      }
+    ],
+    "admissionsEyebrow": "Mana Barumsaa Keenya Makamaa",
+    "admissionsTitle": "Galmee fi Galmeessuu",
+    "admissionsDescription": "Barattoota barnoota sadarkaa lammaffaa barbaadan simannaa. Maatiin ulaagaa galmee ammaa, guyyaa galmee fi qajeelfama galmeessuu waajjira mana barumsaatin mirkaneessuuf ni jajjabeeffama.",
+    "admissionsButton": "Mana Barumsaa Qunnamaa",
+    "admissionsCardTitle": "Odeeffannoo Galmee",
+    "admissionsSteps": [
+      "Waajjira mana barumsaa qunnamaa.",
+      "Ulaagaa galmee ammaa gaafadhaa.",
+      "Unkaalee barataa barbaachisan qopheessaa.",
+      "Adeemsa galmeessuu mootummaa guutaa."
+    ],
+    "admissionsNote": "Guyyaa fi ulaagaan galmee sirriin hoogganummaa mana barumsaatiin mirkanaa'uu qaba.",
+    "newsEyebrow": "Odeeffannoo Hordofaa",
+    "newsTitle": "Oduu fi Taateewwan",
+    "newsDescription": "Durgoo odeeffannoo agarsiisaa waajjira oduu mana barumsaa. Beeksisni mootummaa qabiyyee fakkeenyaa kana ni bakka bu'a.",
+    "newsViewAll": "Oduu fi Taateewwan Hunda Ilaali",
+    "galleryEyebrow": "Jireenya Barattootaa",
+    "galleryTitle": "Galaarii Suuraa",
+    "galleryDescription": "Sochiiwwan mana barumsaa, muuxannoo barachuu fi yeroo yaadatamaa qooddachuuf bakka.",
+    "galleryViewAll": "Galaarii Guutuu Ilaali",
+    "communityTitle": "Wajjin, Carraa Uumna",
+    "communityDescription": "Barattoonni, barsiistonni, maatiin fi hawaasni naannoo barnootaa deeggaru uumuuf gumaachu. Wajjin, barattoota fuuldura ifaaf qophaa'uuf gargaaruu dandeenya.",
+    "communityButton": "Waa'ee Mana Barumsaa Keenya Beeki",
+    "contactEyebrow": "Nu Qunnamaa",
+    "contactTitle": "Hachalu Secondary School Qunnamaa",
+    "contactDescription": "Odeeffannoo mana barumsaa, gaaffii galmee fi gaaffiiwwan biraaf waajjira mana barumsaa qunnamaa.",
+    "contactLocationLabel": "Iddoo Mana Barumsaa",
+    "contactPhoneLabel": "Lakkoofsa Bilbilaa",
+    "contactVisit": "Odeeffannoo Dabalataaf Fuula Qunnamtii Daawwadhaa"
+  },
+  "about": {
+    "heroEyebrow": "Mana Barumsaa Keenya Beeki",
+    "heroTitle": "Waa'ee Hachalu Secondary School",
+    "heroDescription": "Waa'ee mana barumsaa keenyaa, kaayyoo barnootaa, duudhaa fi kutannoo carraa barattootaaf uumuu baradhaa.",
+    "breadcrumb": "Waa'ee Keenya",
+    "overviewEyebrow": "Nuti Eenyu",
+    "overviewTitle": "Beekumsa Ijaaruu, Fuuldura Jajjabeessuu",
+    "overviewP1": "Hachalu Secondary School dhaabbata barnootaa Buusaa, Itoophiyaa keessa argamu. Mana barumsaan barattoota sadarkaa lammaffaa tajaajila; guddina barnootaa, hawaasummaa fi dhuunfaa isaanii ni deeggara.",
+    "overviewP2": "Xiyyeeffannoon barnootaa keenya naannoo barnootaa deeggaru uumuu yoo ta'u, barattoonni beekumsa, dandeettii hojii, of amanuu fi duudhaa gaarii akka horatan gargaara. Barnootni dargaggoonni hawaasa isaanii fi hawaasa bal'aaf gumaachuuf qophaa'uuf gahee guddaa qaba jedhnee amanna.",
+    "overviewGrades": "Kutaa 9–12",
+    "overviewGradesSub": "Barnoota Sadarkaa Lammaffaa",
+    "historyEyebrow": "Seenaa Keenya",
+    "historyTitle": "Seenaa Mana Barumsaa",
+    "historyDescription": "Seenaa mana barumsaa fi gumaacha barnootaaf godhu hubachuu.",
+    "historyCardTitle": "Imala Mana Barumsaa Keenya",
+    "historyP1": "Hachalu Secondary School Buusaa, Itoophiyaa keessa jira. Mana barumsaan barnoota sadarkaa lammaffaa dargaggootaaf kennuudhaan fedhii barnootaa hawaasa naannoo isaa tajaajila.",
+    "historyP2": "Yeroo dheeraa keessatti, mana barumsaan naannoo barsiisuu fi barachuu cimsuu, hirmaannaa barattootaa jajjabeessuu fi guddina barnootaa deeggaruuf maatii fi hawaasa wajjin hojjechuuf kaayyoo qaba.",
+    "historyPendingTitle": "Odeeffannoon seenaa mana barumsaa guutamuu qaba",
+    "historyPendingBody": "Bara hundeeffamaa mootummaa, seenaa hundeeffamaa, taateewwan seenaa ijoo, maqaa duraanii fi guddina guddaa erga mana barumsaatiin mirkanaa'e booda asitti dabalaa.",
+    "visionMissionEyebrow": "Qajeelfama Keenya",
+    "visionMissionTitle": "Mul'ata fi Ergama",
+    "visionMissionDescription": "Qajeelfamoota hojii barnootaa fi gara fuulduraa keenya qajeelchan.",
+    "visionTitle": "Mul'ata Keenya",
+    "visionText": "Mul'anni mootummaa Hachalu Secondary School amma hin dhiyaanne. Kutaan kun erga hoogganummaa mana barumsaatiin mirkanaa'e booda ni haaromfama.",
+    "missionTitle": "Ergama Keenya",
+    "missionText": "Ergamni mootummaa Hachalu Secondary School amma hin dhiyaanne. Kutaan kun erga hoogganummaa mana barumsaatiin mirkanaa'e booda ni haaromfama.",
+    "draftNote": "Barruun mootummaa mirkanaa'uuf eegaa jira.",
+    "objectivesEyebrow": "Kaayyoo Keenya",
+    "objectivesTitle": "Kaayyoo Mana Barumsaa",
+    "objectivesDescription": "Kaayyoonni yaadame guddina barnootaa, guddina dhuunfaa fi hirmaannaa hawaasaa irratti xiyyeeffatu.",
+    "objectives": [
+      "Barattoota Kutaa 9–12 barnoota qulqulluu kennuu.",
+      "Beekumsa, dandeettii, kalaqa fi yaada qulqulluu barattootaa guddisuu.",
+      "Barattoota gidduu naamusaa, itti gaafatamummaa fi kabajaa jajjabeessuu.",
+      "Saayinsii, teeknooloojii, kalaqa fi barachuu hojii jajjabeessuu.",
+      "Barattoota barnoota ol'aanaa fi hojii fuulduraaf qopheessuu.",
+      "Barsiisota, barattoota, maatii fi hawaasa gidduu tumsa cimaa ijaaruu."
+    ],
+    "valuesEyebrow": "Waan Amannu",
+    "valuesTitle": "Duudhaa Keenya",
+    "valuesDescription": "Duudhaawwan hawaasa mana barumsaa gaarii, kabajamaa fi bu'a qabeessa uumuuf gargaaran.",
+    "values": [
+      {
+        "title": "Amanamummaa",
+        "description": "Hawaasa mana barumsaa keessatti dhugaa dubbachuu, iftoomina, itti gaafatamummaa fi amala gaarii jajjabeessuu."
+      },
+      {
+        "title": "Goorisummaa",
+        "description": "Barattoota fi barsiisota sadarkaa barnootaa fi dhuunfaa ol'aanaa galmaan ga'uuf hojjechuuf jajjabeessuu."
+      },
+      {
+        "title": "Kabajaa",
+        "description": "Garagarummaa, adda addummaa dhuunfaa, barsiisota, barattoota fi hawaasa bal'aa kabajuu."
+      },
+      {
+        "title": "Hojii Garee",
+        "description": "Naannoo barnootaa deeggaru fi milkaa'aa uumuuf wajjin hojjechuu."
+      },
+      {
+        "title": "Itti Gaafatamummaa",
+        "description": "Barachuu, sochiiwwan mana barumsaa fi murtee dhuunfaa irratti itti gaafatamummaa fudhachuu."
+      },
+      {
+        "title": "Kalaqa",
+        "description": "Barnoota keessatti kalaqa, furmaata rakkoo fi yaada haaraa deeggaruu."
+      }
+    ],
+    "leadershipEyebrow": "Namoota Keenya",
+    "leadershipTitle": "Hoogganummaa fi Bulchiinsa Mana Barumsaa",
+    "leadershipDescription": "Hoogganummaa fi hojjettoonni mana barumsaa barsiisuu, barachuu fi bulchiinsa gaarii deeggaruuf wajjin hojjetu.",
+    "leadershipRoles": [
+      "Itti Gaafatamaa Mana Barumsaa",
+      "Itti Gaafatamaa Lammaffaa",
+      "Qindeessaa Dhimma Barnootaa",
+      "Qindeessaa Dhimma Barattootaa",
+      "Hooggantoota Damee",
+      "Barsiisota fi Hojjettoota Bulchiinsaa"
+    ],
+    "leadershipPending": "Maqaan fi profaayiliin dabalama",
+    "rulesEyebrow": "Hawaasa Mana Barumsaa",
+    "rulesTitle": "Seera fi Dambii",
+    "rulesDescription": "Kunneen eeggawwan mana barumsaa waliigalaa yaadaman. Seerri mootummaa mana barumsaa isaan bakka bu'uu ykn mirkaneessuu qaba.",
+    "rulesCardTitle": "Itti Gaafatamummaa Barattootaa",
+    "rulesCardSub": "Amala fi itti gaafatamummaa eeggamu",
+    "rules": [
+      "Barattoonni yeroon mana barumsaa dhufuu fi barnoota yeroo isaatti argamuu qabu.",
+      "Barattoonni barsiisota, hojjettoota mana barumsaa fi barattoota kaaniin kabajuu qabu.",
+      "Barattoonni uffata fi sirna uniifoormii mana barumsaa hordofuu qabu.",
+      "Barattoonni daree barnootaa fi dirree mana barumsaa qulqulluu qabuu qabu.",
+      "Barattoonni hojii manaa xumuruu fi sochii barnootaa irratti hirmaachuu qabu.",
+      "Miidhaa qaamaa, doorsisa, jeeqamni fi loogii hin fudhatamu.",
+      "Qabiyyeen mana barumsaa fi meeshaan barnootaa itti gaafatamummaan qabamuu qabu.",
+      "Barattoonni seera qormaataa fi sadarkaa amanamummaa barnootaa hordofuu qabu."
+    ],
+    "rulesNote": "Hubachiisa: Seerri kun yaaduma. Mana barumsaan isa gamaaggamuu fi buukleetii barattootaa fi imaammata naamusaa isaa mirkanaa'e maxxansuu qaba.",
+    "facilitiesEyebrow": "Naannoo Barnootaa",
+    "facilitiesTitle": "Iddoo fi Meeshaalee Mana Barumsaa",
+    "facilitiesDescription": "Iddoo fi qabeenyi barnootaa muuxannoo barattootaa deeggaruu danda'an. Iddoowwan mana barumsaa keessa jiran mirkaneessaa.",
+    "facilities": [
+      {
+        "title": "Daree Barnootaa",
+        "description": "Iddoo barnootaa barsiisuu daree fi hirmaannaa barattootaa deeggaruuf qophaa'e."
+      },
+      {
+        "title": "Mana Kitaabaa",
+        "description": "Iddoo qabeenya barnootaa dubbisuu, qorannoo fi barachuu of danda'e deeggaru."
+      },
+      {
+        "title": "Laaboraatoorii Saayinsii",
+        "description": "Iddoo barachuu hojii gosa barnootaa saayinsii fi qorannoof."
+      },
+      {
+        "title": "Iddoo Teeknooloojii Odeeffannoo",
+        "description": "Qabeenya teeknooloojii beekumsa dijitaalaa fi barnoota kompiitaraa deeggaru."
+      },
+      {
+        "title": "Dirree Mana Barumsaa",
+        "description": "Naannoo mana barumsaa fi bakka alaa barachuu fi sochiiwwan mana barumsaaf oolu."
+      },
+      {
+        "title": "Qabeenya Barnootaa",
+        "description": "Meeshaalee fi qabeenya barnootaa barsiisuu fi barachuu barattootaa deeggaru."
+      }
+    ],
+    "facilitiesPending": "Bal'inni isaa mirkanaa'uu qaba",
+    "achievementsEyebrow": "Adeemsa Kabajuu",
+    "achievementsTitle": "Milkaa'ina fi Sochiiwwan",
+    "achievementsDescription": "Cimina barattootaa, hirmaannaa mana barumsaa fi adeemsa damee barnootaa adda addaa beekuu.",
+    "achievements": [
+      {
+        "title": "Milkaa'ina Barnootaa",
+        "description": "Barattoota bu'aa barnootaa cimaa fi kutannoo barachuu agarsiisan beekuu."
+      },
+      {
+        "title": "Guddina Barattootaa",
+        "description": "Hirmaannaa, hoogganummaa, naamusaa fi guddina dhuunfaa jajjabeessuu."
+      },
+      {
+        "title": "Ispoortii fi Sochiiwwan",
+        "description": "Sochiiwwan ala barnootaatiin hojii garee, hirmaannaa fi dorgommii fayya qabeessa jajjabeessuu."
+      }
+    ],
+    "achievementsPendingTitle": "Milkaa'inoota mootummaa dabalama",
+    "achievementsPendingBody": "Bu'aan qormaataa, badhaasni, milkaa'inni dorgommii, pirojektii barattootaa fi adeemsi mana barumsaa erga mirkanaa'e booda asitti dabalama. Bu'aan ykn badhaasni hin mirkanaa'ne hin maxxanamu.",
+    "communityTitle": "Wajjin, Fuuldura Gaarii Ijaarra",
+    "communityDescription": "Barattoonni, barsiistonni, maatiin fi hawaasni naannoo barnootaa cimaa uumuu keessatti gahee guddaa qabu. Barachuu fi milkaa'ina barattootaa deeggaruuf wajjin haa hojjennu.",
+    "communityButton": "Mana Barumsaa Keenya Qunnamaa"
+  },
+  "academics": {
+    "heroEyebrow": "Barnoota",
+    "heroTitle": "Barnoota Ijaartu",
+    "heroAccent": "Fuuldura Of Amanaa",
+    "heroDescription": "Hachalu Secondary School barattoota Kutaa 9–12 sirna barnootaa bal'aa, barsiisuu kaayyoo qabu fi qajeelfama barnootaa cimaa ta'eetiin deeggara.",
+    "breadcrumb": "Barnoota",
+    "admissionsButton": "Odeeffannoo Galmee",
+    "resourcesButton": "Qabeenya Barnootaa",
+    "introEyebrow": "Sirna Barnootaa Keenya",
+    "introTitle": "Barnoota sadarkaa lammaffaa guddina irratti hundaa'e",
+    "introP1": "Sirni barnootaa Hachalu Secondary School barattoonni bu'uura Kutaa 9 irraa hanga qophii qormaata Kutaa 12 tartiibaan beekumsa akka ijaaran gargaaruuf qophaa'e.",
+    "introP2": "Barsiisni beekumsa gosa barnootaa hojii, marii fi yaada deebii wajjin walitti maku. Barattoonni gaaffii gaafachuu, warra kaanii wajjin hojjechuu fi barachuu ofii isaaniif itti gaafatamummaa fudhachuuf jajjabeeffamu.",
+    "calendarButton": "Kalendarii Barnootaa Ilaali",
+    "contactButton": "Mana Barumsaa Qunnamaa",
+    "fourGradesTitle": "Sadarkaa Kutaa Afur",
+    "fourGradesDescription": "Bara barnootaa sadarkaa lammaffaa tokkoon tokkoon isaa kaayyoo mataa isaa qaba: bu'uura ijaaruu irraa hanga jireenya Kutaa 12 boodaaf qophaa'uu.",
+    "gradesEyebrow": "Sadarkaa Kutaa",
+    "gradesTitle": "Barnoota Sadarkaa Lammaffaa Sadarkaa Hunda Keessatti",
+    "gradesDescription": "Barattoonni Kutaa 9 hanga 12 keessa osoo ce'aa jiranii waan irratti xiyyeeffatan durgoo.",
+    "grades": {
+      "grade-9": {
+        "grade": "Kutaa 9",
+        "subtitle": "Bu'uura fi ce'umsa",
+        "description": "Bari baroota sadarkaa lammaffaa jalqabaa bu'uura cimaa gosa barnootaa ijoo keessatti ijaaruu, amala barachuu horachuu fi barattoonni amanamaan jireenya mana barumsaa keessatti makamuu irratti xiyyeeffata.",
+        "focus": ["Bu'uura gosa barnootaa", "Amala barachuu of danda'e", "Of amanuu fi hirmaannaa"]
+      },
+      "grade-10": {
+        "grade": "Kutaa 10",
+        "subtitle": "Cimsuu fi qajeelfama",
+        "description": "Barattoonni beekumsa gosa barnootaa cimsu, yaada haala haaraa keessatti hojiitti hiikan, gosa barnootaa gadi fageenyaan xiyyeeffachuu barbaadan adda baasuu jalqabu.",
+        "focus": ["Beekumsa cimsuu", "Hojii irra oolmaa", "Kaayyoo kaa'uu"]
+      },
+      "grade-11": {
+        "grade": "Kutaa 11",
+        "subtitle": "Gadi fageenya fi itti gaafatamummaa",
+        "description": "Barachuun adda ta'e fi of danda'e ta'a. Barattoonni qulqullinaan yaaduu, hojii dheeraa bulchuu fi adeemsa isaaniif itti gaafatamummaa guddaa fudhachuuf jajjabeeffamu.",
+        "focus": ["Gadi fageenya gosa barnootaa", "Yaada qulqulluu", "Hojii of danda'e"]
+      },
+      "grade-12": {
+        "grade": "Kutaa 12",
+        "subtitle": "Qophii fi tarkaanfii itti aanu",
+        "description": "Barni dhumaa beekumsa gosa barnootaa, gaafannoo qindeessaa, qophii qormaataa fi karoora jireenya sadarkaa lammaffaa booda walitti fida.",
+        "focus": ["Gaafannoo qindeessaa", "Shaakala qormaataa", "Karaa fuulduraa"]
+      }
+    },
+    "demoNoticeTitle": "Bal'ina kutaa fi gosa barnootaa",
+    "demoNoticeBody": "Kutaaleen, gosoonni barnootaa fi sagantaan yeroo bara barnootaa ammaa hoogganummaa mana barumsaatiin mirkanaa'uu qabu.",
+    "subjectsEyebrow": "Damee Barachuu",
+    "subjectsTitle": "Gosa Barnootaa",
+    "subjectsDescription": "Sirni barnootaa bal'aan afaan, herrega, saayinsii, hubannoo hawaasaa, teeknooloojii fi kalaqa deeggara.",
+    "subjects": {
+      "languages": {
+        "title": "Afaanota",
+        "description": "Dandeettii dubbisuu, barreessuu, dubbachuu fi dhaggeeffachuu kan qunnamtii fi barachuu sirna barnootaa hunda keessatti deeggaru."
+      },
+      "mathematics": {
+        "title": "Herrega",
+        "description": "Lakkoofsa, furmaata rakkoo fi yaada qulqulluu shaakala fi hojii irra oolmaa qindeessaan guddisu."
+      },
+      "sciences": {
+        "title": "Saayinsii Uumamaa",
+        "description": "Hubannoo saayinsii, qorannoo fi yaada ragaa irratti hundaa'e hojii hojii fi yaadaatiin guddisu."
+      },
+      "social": {
+        "title": "Saayinsii Hawaasaa",
+        "description": "Hubannoo namoota, iddoowwan, hawaasota fi addunyaa, carraa marii fi qorannoof qabu."
+      },
+      "technology": {
+        "title": "Teeknooloojii Odeeffannoo",
+        "description": "Dandeettii dijitaalaa, itti fayyadama teeknooloojii itti gaafatamummaa fi furmaata rakkoo meeshaa kompiitaraatiin."
+      },
+      "arts": {
+        "title": "Aartii fi Barnoota Qaamaa",
+        "description": "Ibsa kalaqaa, hojii garee, sochii fi fayyaa sochii ijaa, agarsiisaa fi qaamaatiin."
+      }
+    },
+    "approachEyebrow": "Barsiisuu fi Barachuu",
+    "approachTitle": "Barattoonni Asitti Akkamitti Baratu",
+    "approachDescription": "Mala hojii fi deeggarsa kan barattoota barnoota isaanii keessatti hirmaachaa akka turan godhu.",
+    "approach": {
+      "purposeful": {
+        "title": "Barsiisa kaayyoo qabu",
+        "description": "Barnoonni galma barnootaa ifa irratti hundaa'a, kanaaf barattoonni maal akka baratanii fi maaliif barbaachisu hubatu."
+      },
+      "participation": {
+        "title": "Hirmaannaa cimaa",
+        "description": "Marii, walta'iinsa fi hojii hojii barattootaaf carraa barachuu isaanii keessatti hirmaachuuf yeroo yeroon kenna."
+      },
+      "practical": {
+        "title": "Walqabsiisa hojii",
+        "description": "Yeroo danda'ame yaadni haala dhugaa wajjin walqabsiifama, kanaaf beekumsi faayidaa qabaachaa fi yaadatamaa ta'a."
+      },
+      "feedback": {
+        "title": "Yaada deebii deeggarsa",
+        "description": "Yaadni deebii yeroo yeroon barattoonni adeemsa beekuu, hanqina fooyyessuu fi tarkaanfii itti aanu amanamaan fudhachuuf gargaara."
+      }
+    },
+    "assessmentEyebrow": "Madaallii",
+    "assessmentTitle": "Adeemsa Barattootaa Hubachuu",
+    "assessmentDescription": "Madaalliin ragaa guyyuu daree barnootaa qormaata yeroo qabatee wajjin walitti fida.",
+    "assessment": {
+      "continuous": {
+        "title": "Madaallii itti fufiinsa qabu",
+        "description": "Ragaan daree barnootaa itti fufiinsa qabu barsiisotaan adeemsa bara guutuu hubachuuf gargaara.",
+        "items": [
+          "Hirmaannaa daree fi hojii barreeffamaa",
+          "Pirojektii, agarsiisa fi hojii hojii",
+          "Madaallii gabaabaa fi ilaalcha barsiisaa"
+        ]
+      },
+      "examinations": {
+        "title": "Qormaata yeroo qabatee",
+        "description": "Yeroon madaallii idileen carraa barachuu yeroo dheeraa keessatti gamaaggamuu kenna.",
+        "items": [
+          "Qormaata daree fi mana barumsaa karoorfame",
+          "Gaafannoo fi shaakala qormaataa",
+          "Qophii qormaata biyoolessaa Kutaa 12, yoo barbaachisaa ta'e"
+        ]
+      }
+    },
+    "notes": [
+      "Tarreefi gosa barnootaa, qindeessaa barsiisuu fi imaammatni madaallii hoogganummaa mana barumsaatiin mirkanaa'uu qabu.",
+      "Guyyaan kalendarii barnootaa weebsaayitii kana irratti mul'atu ragaa agarsiisaa waan ta'eef guyyaa mootummaa miti.",
+      "Maatiin sirna barnootaa mootummaa ammaaf waajjira mana barumsaa qunnamuu qabu."
+    ],
+    "calendarEyebrow": "Kalendarii Barnootaa",
+    "calendarTitle": "Taateewwan Agarsiisaa Dhufan",
+    "calendarDescription": "Kalendariin mana barumsaa amma hin maxxanamne. Taateewwan fakkeenyaa kunneen kalendariin barnootaa akkamitti mul'atu agarsiisu.",
+    "calendarPreviewText": "Kalendarii ji'a ji'aan guutuu taateewwan fakkeenyaa wajjin ilaalaa.",
+    "openCalendar": "Kalendarii Banaa",
+    "resourcesTitle": "Qabeenya Barnootaa",
+    "resourcesDescription": "Qajeelfamni barachuu, tarreen dubbisuu fi meeshaan barnootaa erga mana barumsaatiin mirkanaa'e booda kutaa Qabeenya keessatti maxxanamu.",
+    "browseResources": "Qabeenya Ilaali",
+    "faqEyebrow": "Gaaffiiwwan Barnootaa",
+    "faqTitle": "Gaaffii fi Deebii Yeroo Baay'ee Gaafatamu",
+    "faqDescription": "Deebii waliigalaa gosa barnootaa, madaallii fi jireenya barnootaa irratti.",
+    "moreQuestions": "Gaaffii dabalataa qabduu?",
+    "fullFaqLink": "Gaaffii fi Deebii guutuu daawwadhaa",
+    "ctaTitle": "Mana Barumsaa Keenya Makamuuf Qophii Dha?",
+    "ctaDescription": "Adeemsa galmee gamaaggamii waajjira mana barumsaa ulaagaa ammaa fi odeeffannoo mootummaaf qunnamaa.",
+    "ctaPrimary": "Galmee Ilaali",
+    "ctaSecondary": "Mana Barumsaa Qunnamaa"
+  },
+  "admissions": {
+    "heroEyebrow": "Galmee",
+    "heroTitle": "Imala Keessan Jalqabaa",
+    "heroAccent": "Hachalu Wajjin",
+    "heroDescription": "Qajeelfama waliigalaa maatii barnoota sadarkaa lammaffaa Hachalu Secondary School kan Buusaa, Itoophiyaa barbaadaniif.",
+    "breadcrumb": "Galmee",
+    "contactButton": "Mana Barumsaa Qunnamaa",
+    "academicsButton": "Barnoota Ilaali",
+    "introEyebrow": "Mana Barumsaa Keenya Makamaa",
+    "introTitle": "Galmee fi Galmeessuu",
+    "introP1": "Hachalu Secondary School maatii barattoota Kutaa 9–12 barnoota sadarkaa lammaffaa barbaadaniif simata. Fuulli kun adeemsa galmee waliigalaa maatiin waan eegalu hubatanii akka qophaa'an ibsa.",
+    "introP2": "Guyyaan galmee, kaffaltiin fi ulaagaan unkaa mootummaa weebsaayitii kana irratti hin maxxanamne. Maatiin iyyuu odeeffannoo ammaa kallattiin waajjira mana barumsaatiin mirkaneessuu qabu.",
+    "askButton": "Waa'ee Galmee Gaafadhaa",
+    "documentsButton": "Unkaalee fi Foormii",
+    "beforeTitle": "Utuu Hin Jalqabin",
+    "beforeItems": [
+      "Galmee ammaa mirkaneessuuf waajjira mana barumsaa qunnamaa.",
+      "Tarree unkaalee mootummaa gaafadhaa.",
+      "Guyyaa fi kaffaltii mirkanaa'e eegaa, sana booda qophii godhaa."
+    ],
+    "eligibilityEyebrow": "Eenyu Galmeeffamuu Danda'a",
+    "eligibilityTitle": "Qajeelfama Ulaagaa",
+    "eligibilityDescription": "Qajeelfama waliigalaa barattoota fi maatii galmee barbaadaniif. Mana barumsaan ulaagaa dhumaa galmee tokkoon tokkoon isaaf mirkaneessa.",
+    "eligibility": {
+      "entry": {
+        "title": "Galmee sadarkaa lammaffaa",
+        "description": "Barattoonni Kutaa 9 seenan yeroo baay'ee sadarkaa barnootaa duraa xumuranii eegamu. Ulaagaan galmee mootummaa mana barumsaatiin mirkanaa'a."
+      },
+      "transfer": {
+        "title": "Barattoota ce'an",
+        "description": "Barattoonni mana barumsaa sadarkaa lammaffaa biraa ce'an ragaa mana barumsaa duraanii gaafatamuu danda'u. Bakki argamu iddoo jiru fi imaammata mana barumsaa irratti hundaa'a."
+      },
+      "age": {
+        "title": "Umurii fi eenyummaa",
+        "description": "Ulaagaan umurii fi eenyummaa yeroo galmeessuu mirkanaa'a. Maatiin unkaalee eenyummaa fudhataman waajjira mana barumsaa gaafachuu qabu."
+      },
+      "readiness": {
+        "title": "Qophii barachuu",
+        "description": "Barattoonni jireenya mana barumsaa keessatti hirmaachuuf, imaammata amalaa mana barumsaa hordofuuf fi sirna barnootaa keessatti hirmaachuuf qophaa'uu qabu."
+      }
+    },
+    "documentsEyebrow": "Duraan Qopheessaa",
+    "documentsTitle": "Unkaalee Barbaachisoo Danda'an",
+    "documentsDescription": "Tarree waliigalaa unkaalee yeroo galmee mana barumsaa baay'ee gaafataman.",
+    "checklistTitle": "Tarree unkaalee",
+    "documents": {
+      "form": {
+        "name": "Unkaa galmee guutame",
+        "note": "Unkaan mootummaa yeroo galmeen banaa ta'e ni kennama."
+      },
+      "records": {
+        "name": "Ragaa mana barumsaa duraanii",
+        "note": "Kaardii bu'aa ykn ragaa ce'umsaa, akkuma mana barumsaan gaafate."
+      },
+      "identification": {
+        "name": "Unkaalee eenyummaa barataa",
+        "note": "Gosoonni eenyummaa fudhataman waajjira mana barumsaatiin mirkanaa'u."
+      },
+      "photos": {
+        "name": "Suuraa dhiyeenyaa",
+        "note": "Lakkoofsi fi bifni yeroo galmeessuu mirkanaa'a."
+      },
+      "additional": {
+        "name": "Unkaalee dabalataa kamiyyuu",
+        "note": "Waajjirri mana barumsaa tarree dhumaa kenna."
+      }
+    },
+    "checklistPendingTitle": "Tarreen mootummaa eegaa jira",
+    "checklistPendingBody": "Tarreen kun qajeelfama waliigalaa qofa. Waajjirri mana barumsaa tarree unkaalee dhumaa kenna; isaan orijinaalii fi koppii barbaachisan mirkaneessa.",
+    "deadlinesTitle": "Daangaan yeroo hin maxxanamne",
+    "deadlinesBody": "Guyyaan fi daangaan galmee weebsaayitii kana irratti hin ibsamne, sababiin isaas hin mirkanaanne.",
+    "viewResources": "Qabeenya Ilaali",
+    "stepsEyebrow": "Akkamitti Galmeeffama",
+    "stepsTitle": "Adeemsa Galmee",
+    "stepsDescription": "Qajeelfama tarkaanfii tarkaanfiin waliigalaa. Waajjirri mana barumsaa adeemsa mootummaa galmee tokkoon tokkoof mirkaneessa.",
+    "steps": {
+      "contact": {
+        "title": "Waajjira mana barumsaa qunnamaa",
+        "description": "Waa'ee galmee ammaa, iddoo jiru, ulaagaa fi tarree unkaalee mootummaa gaafadhaa."
+      },
+      "prepare": {
+        "title": "Unkaalee barbaachisan qopheessaa",
+        "description": "Unkaalee mana barumsaatiin mirkanaa'an sassaabaa. Yoo gaafatame orijinaalii fi koppii fidaa."
+      },
+      "submit": {
+        "title": "Iyyata galchi",
+        "description": "Unkaa mootummaa guutii, adeemsa waajjira mana barumsaatiin ibsameen galchi."
+      },
+      "review": {
+        "title": "Gamaaggama fi iddoo kennaa",
+        "description": "Mana barumsaan iyyatoota gamaaggamee, imaammata fi dandeettii isaatiin iddoo mirkaneessa."
+      },
+      "register": {
+        "title": "Galmeessuu xumuri",
+        "description": "Erga fudhatame booda galmeessuu xumuri, guyyaa jalqabaa mirkaneessi, odeeffannoo makamaa fudhadhu."
+      }
+    },
+    "guidelinesEyebrow": "Qajeelfama Galmee",
+    "guidelinesTitle": "Qajeelfama Galmee Gargaaru",
+    "guidelinesDescription": "Gorsa hojii maatiin galmee salphaa qopheessuuf gargaaru.",
+    "guidelines": {
+      "official": {
+        "title": "Odeeffannoo mootummaa fayyadami",
+        "description": "Guyyaa, kaffaltii, unkaa fi ulaagaa kallattiin waajjira mana barumsaatiin mirkaneessii, sana booda qophii godhi."
+      },
+      "copies": {
+        "title": "Koppii qabsiisi",
+        "description": "Unkaalee galche fi ragaa galmee mana barumsaatiin kennames koppii qabaadhu."
+      },
+      "name": {
+        "title": "Maqaa mootummaa fayyadami",
+        "description": "Maqaan fi odeeffannoon barataa unkaalee eenyummaa yeroo galmeessuu fayyadaman wajjin tokko ta'uu mirkaneessi."
+      },
+      "support": {
+        "title": "Deeggarsa gaafadhu",
+        "description": "Yoo ulaagaan ifa hin taane ykn unkaan hanqinate, utuu daangaan galmee hin ga'in waajjira mana barumsaa qunnami."
+      }
+    },
+    "importantTitle": "Odeeffannoo galmee barbaachisaa",
+    "notes": [
+      "Guyyaan fi daangaan galmee weebsaayitii kana irratti hin maxxanamne.",
+      "Kaffaltiin barnootaa fi galmee asitti hin ibsamne, sababiin isaas hanginni mootummaa hin mirkanaanne.",
+      "Fuulli kun qajeelfama qindaa'e qofa. Hoogganummaan mana barumsaa ulaagaa fi murtee dhumaa kenna."
+    ],
+    "faqEyebrow": "Gaaffiiwwan Galmee",
+    "faqTitle": "Gaaffii fi Deebii Yeroo Baay'ee Gaafatamu",
+    "faqDescription": "Gaaffiiwwan maatii waa'ee Hachalu Secondary School galmeeffachuu gaafatan.",
+    "moreAnswers": "Deebii dabalataa barbaadduu?",
+    "fullFaqLink": "Gaaffii fi Deebii guutuu dubbisi",
+    "supportTitle": "Deeggarsa Galmee Barbaadduu?",
+    "supportDescription": "Odeeffannoo galmee mootummaa, ulaagaa ammaa fi iddoo jiruuf waajjira mana barumsaa qunnamaa."
+  },
+  "news": {
+    "heroEyebrow": "Oduu fi Taateewwan",
+    "heroTitle": "Seenaa Gara",
+    "heroAccent": "Hawaasa Mana Barumsaa Keenya",
+    "heroDescription": "Beeksisa, sochiiwwan mana barumsaa fi odeeffannoo Hachalu Secondary School. Barruuleen armaan gadii qabiyyee agarsiisaa ifatti ibsame.",
+    "breadcrumb": "Oduu fi Taateewwan",
+    "calendarButton": "Kalendarii Mana Barumsaa",
+    "galleryButton": "Suuraa Ilaali",
+    "demoTitle": "Waajjira oduu agarsiisaa",
+    "demoBody": "Barruun fuula kana irratti argamu hunda qabiyyee fakkeenyaa agarsiisaaf qofa. Beeksisa mana barumsaa mirkanaa'e hin gabaasu. Oduun mootummaa erga mana barumsaatiin kennametti isa bakka bu'a.",
+    "featuredEyebrow": "Seenaa Addaa",
+    "featuredTitle": "Haaromsa Haaraa",
+    "newsroomEyebrow": "Waajjira Oduu",
+    "newsroomTitle": "Oduu fi Haaromsa",
+    "newsroomDescription": "Barruulee agarsiisaa barbaadi ykn gosaan calali.",
+    "searchLabel": "Oduu barbaadi",
+    "searchPlaceholder": "Barruulee barbaadi...",
+    "clearSearch": "Barbaachuu haqi",
+    "showing": "Barruulee agarsiisaa {{visible}} keessaa {{total}} agarsiisaa jira.",
+    "emptyTitle": "Barruun barbaachisaa wajjin hin walsimu",
+    "emptyDescription": "Jecha biraa yaalaa ykn gosa biraa filachuudhaan barruulee agarsiisaa dabalataa ilaalaa.",
+    "resetFilters": "Calallii haaromsi",
+    "eventsEyebrow": "Dhufaa Jiru",
+    "eventsTitle": "Taateewwan Mana Barumsaa",
+    "eventsDescription": "Taateewwan kalendarii fakkeenyaa sochiiwwan mana barumsaa akkamitti mul'atan agarsiisu.",
+    "openCalendar": "Kalendarii Guutuu Banaa",
+    "announcementsEyebrow": "Beeksisa",
+    "announcementsTitle": "Beeksisa Dhiyeenyaa",
+    "announcementsDescription": "Tarree gabaabaa beeksisa agarsiisaa.",
+    "contactOffice": "Waajjira Mana Barumsaa Qunnamaa",
+    "ctaTitle": "Mana Barumsaa Keenya Wajjin Qunnamaa",
+    "ctaDescription": "Jireenya mana barumsaa dabalataan ilaaluuf galaarii fi kalendarii ilaalaa, ykn odeeffannoo mootummaaf waajjira qunnamaa.",
+    "ctaPrimary": "Galaarii Daawwadhaa",
+    "ctaSecondary": "Nu Qunnamaa",
+    "categories": {
+      "all": "Hunda",
+      "school-news": "Oduu Mana Barumsaa",
+      "announcements": "Beeksisa",
+      "events": "Taateewwan",
+      "academic-life": "Jireenya Barnootaa"
+    },
+    "articles": {
+      "academic-year-preparation": {
+        "title": "Bara Barnootaa Cimaa Qopheessuu",
+        "excerpt": "Haaromsa agarsiisaa waa'ee akkaataa barattoonni fi maatiin yeroo barnootaaf qophaa'uu danda'an.",
+        "content": [
+          "Qabiyyeen kun agarsiisa fuula oduuuf qophaa'e. Beeksisa mana barumsaa mootummaa miti.",
+          "Yeroo barnootaa haaraaf qophiin yeroo baay'ee meeshaa barachuu qindeessuu, eeggawwan gamaaggamuu fi maatiin waajjira mana barumsaa akkamitti qunnamuu qaban beekuu dabalata.",
+          "Guyyaan, qajeelfamni fi ulaagaan mootummaa erga hoogganummaa mana barumsaatiin mirkanaa'an booda barruu fakkeenyaa kana bakka bu'u."
+        ]
+      },
+      "grade-12-study-skills": {
+        "title": "Workshooppii Dandeettii Barachuu Kutaa 12",
+        "excerpt": "Barruu agarsiisaa waa'ee workshooppii karoora gaafannoo fi shaakala qormaataa ibsu.",
+        "content": [
+          "Barruun kun qabiyyee fakkeenyaa agarsiisa weebsaayitiitiif qofa; taatee mana barumsaa mirkanaa'e hin gabaasu.",
+          "Workshooppiin dandeettii barachuu yeroo baay'ee bulchiinsa yeroo, gaafannoo sochii, qindeessuu barruu fi mala qormaata tasgabbiin bira ga'uu dabalata.",
+          "Bal'inni workshooppii dhugaa, guyyaa fi qindeessaa hirmaannaa wajjin, waajjira mana barumsaatiin mirkanaa'uu qaba."
+        ]
+      },
+      "science-innovation-exhibition": {
+        "title": "Agarsiisa Saayinsii fi Kalaqaa",
+        "excerpt": "Durgoo agarsiisaa agarsiisa barattootaa saayinsii hojii fi kalaqa kabaju.",
+        "content": [
+          "Qabiyyeen kun oduu agarsiisaa. Taateen asitti ibsame taatee mana barumsaa mootummaa ta'uun hin mirkanaanne.",
+          "Agarsiisni barattootaa barattootaaf carraa qorannoo, dizaayinii fi qorannoo haala deeggarsa keessatti dhiyeessuuf kennuu danda'a.",
+          "Yeroo odeeffannoo mirkanaa'e argame, barruun kun bal'ina taatee, suuraa fi sagantaa mootummaadhaan bakka bu'uu danda'a."
+        ]
+      },
+      "library-reading-week": {
+        "title": "Torbee Dubbisaa Mana Kitaabaa",
+        "excerpt": "Seenaa agarsiisaa waa'ee amala dubbisuu, itti fayyadama mana kitaabaa fi barachuu of danda'e.",
+        "content": [
+          "Qabiyyeen kun agarsiisa weebsaayitiitiif qophaa'e; beeksisa mootummaa miti.",
+          "Torbeen dubbisaa barattoota kitaaba haaraa sakatta'uu, gorsa qooddachuu fi amala dubbisuu yeroo yeroon horachuuf jajjabeessuu danda'a.",
+          "Sagantaan mana kitaabaa mootummaa erga mana barumsaatiin mirkanaa'e booda maxxanama."
+        ]
+      },
+      "parent-teacher-consultation": {
+        "title": "Odeeffannoo Marii Maatii fi Barsiisaa",
+        "excerpt": "Qajeelfama agarsiisaa waa'ee akkaataa marii maatii fi barsiisaa adeemsa barataa deeggaru.",
+        "content": [
+          "Qabiyyeen kun agarsiisa fuulaaf qofa. Beeksisa marii yeroo qabatee hin ta'u.",
+          "Mariin maatii fi barsiisaa maatiin fi barsiistonni ilaalcha qooddachuu, adeemsa kabajuu fi tarkaanfii itti aanu hojii irratti waliif hiruuf gargaara.",
+          "Guyyaan, sa'aatiin fi qindeessaan mirkanaa'e yeroo argame karaa mana barumsaa mootummaatiin qooddama."
+        ]
+      },
+      "sports-day-highlights": {
+        "title": "Keeyyata Guyyaa Ispoortii",
+        "excerpt": "Barruu agarsiisaa hojii garee, hirmaannaa fi sochii qaamaa kabaju.",
+        "content": [
+          "Barruun fakkeenyaa kun agarsiisa dizaayiniif qofa; taatee mana barumsaa mirkanaa'e hin ibsu.",
+          "Guyyaan ispoortii hawaasa mana barumsaa sochii garee, dorgommii hiriyyaa fi hafuura mana barumsaa walitti fida.",
+          "Gabaasni fi suuraan taatee mootummaa erga mana barumsaatiin kennametti qabiyyee agarsiisaa kana bakka bu'u."
+        ]
+      }
+    }
+  },
+  "newsDetail": {
+    "notFoundTitle": "Barruun Hin Argamne",
+    "notFoundDescription": "Barruun oduu barbaaddan hin jiru. Qaxxaamura ta'ee ykn bakka bu'ee ta'uu danda'a.",
+    "notFoundBreadcrumb": "Barruun Hin Argamne",
+    "backToNews": "Gara Oduu Deebi'i",
+    "returnHome": "Gara Manaa Deebi'i",
+    "demoTitle": "Barruu agarsiisaa",
+    "demoBody": "Ilaalchi dubbisuu kun qabiyyee fakkeenyaa agarsiisa. Beeksisa mana barumsaa mootummaa miti.",
+    "schoolOffice": "Waajjira Mana Barumsaa",
+    "minutesRead": "Daqiiqaa 3 dubbisa",
+    "officialNoteTitle": "Hubachiisa odeeffannoo mootummaa:",
+    "officialNoteBody": "Beeksisa, guyyaa fi ulaagaa mana barumsaa yeroo hunda waajjira mana barumsaa ykn karaa mootummaa mirkaneessaa.",
+    "allArticles": "Barruulee Hunda",
+    "contactSchool": "Mana Barumsaa Qunnamaa",
+    "detailsTitle": "Bal'ina barruu",
+    "category": "Gosa",
+    "published": "Maxxanfame",
+    "contentType": "Gosa qabiyyee",
+    "demonstration": "Agarsiisaa",
+    "moreTitle": "Waan dabalataa waajjira oduu irraa",
+    "moreDescription": "Barruulee agarsiisaa dabalataa ilaalaa ykn gaaffii fi deebii mana barumsaa dubbisaa.",
+    "readFaq": "Gaaffii fi Deebii Dubbisi",
+    "relatedEyebrow": "Dubbisuu Itti Fufi",
+    "relatedTitle": "Barruulee Walqabatan",
+    "relatedDescription": "Seenaa agarsiisaa dabalataa waajjira oduu mana barumsaa irraa.",
+    "ctaTitle": "Mana Barumsaa Keenya Dabalataan Ilaali",
+    "ctaDescription": "Sirna barnootaa, qajeelfama galmee fi galaarii suuraa keenya ilaalaa.",
+    "ctaPrimary": "Barnoota Ilaali",
+    "ctaSecondary": "Suuraa Ilaali",
+    "breadcrumbPrefix": "Oduu"
+  },
+  "gallery": {
+    "heroEyebrow": "Galaarii Mana Barumsaa",
+    "heroTitle": "Yeroo Gara",
+    "heroAccent": "Jireenya Mana Barumsaa",
+    "heroDescription": "Durgoo ijoo sochiiwwan mana barumsaa, barachuu daree, ispoortii, aadaa, taateewwan fi naannoo mana barumsaa. Suuraan hundi fakkii agarsiisaa yeroof qophaa'e.",
+    "breadcrumb": "Suuraa",
+    "studentLifeButton": "Jireenya Barattootaa Ilaali",
+    "newsButton": "Oduu fi Taateewwan",
+    "demoTitle": "Fakkii agarsiisaa yeroof",
+    "demoBody": "Suuraan mana barumsaa mootummaa amma hin jiru.",
+    "collectionEyebrow": "Walitti Qabaa Suuraa",
+    "collectionTitle": "Galaarii Ilaali",
+    "collectionDescription": "Walitti qabaa gosaan calali, sana booda durgoo banuuf suuraa filadhu.",
+    "countLabel": "Suuraa mul'atan: {{count}}",
+    "emptyTitle": "Gosa kana keessatti suuraan hin jiru",
+    "emptyDescription": "Galaarii agarsiisaa itti fufuuf gosa biraa filadhu.",
+    "showAll": "Suuraa hunda agarsiisi",
+    "imageCounter": "Suuraa {{current}} / {{total}}",
+    "closePreview": "Durgoo suuraa cufi",
+    "previousImage": "Suuraa duraa",
+    "nextImage": "Suuraa itti aanu",
+    "openPreview": "Durgoo suuraa bani: {{caption}}",
+    "lightboxNote": "Fakkii agarsiisaa — suuraa mana barumsaa mootummaadhaan bakka bu'i.",
+    "note": "Fakkii agarsiisaa yeroof — suuraa mana barumsaa mootummaadhaan bakka bu'i.",
+    "officialTitle": "Suuraa Mana Barumsaa Mootummaa",
+    "officialDescription": "Bakkeewwan kunneen suuraa mootummaa Hachalu Secondary School erga mana barumsaatiin kennametti agarsiisu. Ammaaf fakkii bakka bu'aa mul'ata.",
+    "officialStatus": "Suuraan mootummaa eegaa jira",
+    "ctaTitle": "Jireenya Daree Booda Argadhu",
+    "ctaDescription": "Sochiiwwan barattootaa, ispoortii, kilabii fi jireenya aadaa Hachalu Secondary School baradhu.",
+    "ctaPrimary": "Jireenya Barattootaa",
+    "ctaSecondary": "Mana Barumsaa Qunnamaa",
+    "categories": {
+      "all": "Hunda",
+      "school-activities": "Sochiiwwan Mana Barumsaa",
+      "classroom": "Sochiiwwan Daree Barnootaa",
+      "sports": "Ispoortii",
+      "cultural": "Sochiiwwan Aadaa",
+      "events": "Taateewwan Barnootaa",
+      "environment": "Naannoo Mana Barumsaa"
+    },
+    "items": {
+      "school-activities-1": {
+        "alt": "Fakkii agarsiisaa barattoota sochii mana barumsaa keessatti hirmaachaa jiran.",
+        "caption": "Barattoonni sochii mana barumsaa keessatti hirmaachaa jiru"
+      },
+      "classroom-1": {
+        "alt": "Fakkii agarsiisaa haala barachuu daree barnootaa.",
+        "caption": "Daree barnootaa keessatti wajjin barachuu"
+      },
+      "sports-1": {
+        "alt": "Fakkii agarsiisaa sochii ispoortii mana barumsaa.",
+        "caption": "Hafuura garee dirree mana barumsaa irratti"
+      },
+      "cultural-1": {
+        "alt": "Fakkii agarsiisaa sochii aadaa mana barumsaa.",
+        "caption": "Aadaa fi hawaasa kabajuu"
+      },
+      "events-1": {
+        "alt": "Fakkii agarsiisaa taatee barnootaa.",
+        "caption": "Taatee mana barumsaa irratti yaada qooddachuu"
+      },
+      "environment-1": {
+        "alt": "Fakkii agarsiisaa naannoo mana barumsaa.",
+        "caption": "Naannoo mana barumsaa simannaa qabu"
+      },
+      "school-activities-2": {
+        "alt": "Fakkii agarsiisaa barattoota sochii garee irratti hojjechaa jiran.",
+        "caption": "Sochii garee irratti wajjin hojjechuu"
+      },
+      "classroom-2": {
+        "alt": "Fakkii agarsiisaa marii daree barnootaa.",
+        "caption": "Daree keessatti marii fi argachuu"
+      },
+      "sports-2": {
+        "alt": "Fakkii agarsiisaa barattoota ispoortii taphachaa jiran.",
+        "caption": "Ispoortiidhaan of amanuu ijaaruu"
+      },
+      "cultural-2": {
+        "alt": "Fakkii agarsiisaa muuziqaa fi agarsiisa aadaa.",
+        "caption": "Muuziqaa, afaan fi aadaa waloo"
+      },
+      "events-2": {
+        "alt": "Fakkii agarsiisaa agarsiisa mana barumsaa.",
+        "caption": "Hojii hawaasa mana barumsaaf dhiyeessuu"
+      },
+      "environment-2": {
+        "alt": "Fakkii agarsiisaa dirree mana barumsaa.",
+        "caption": "Bakka barachuu fi walga'iif"
+      }
+    }
+  },
+  "contact": {
+    "heroEyebrow": "Nu Qunnamaa",
+    "heroTitle": "Mana Barumsaa Keenya",
+    "heroAccent": "Qunnamaa",
+    "heroDescription": "Odeeffannoo mana barumsaa, gaaffii galmee fi gaaffiiwwan biraaf waajjira mana barumsaa qunnamaa.",
+    "breadcrumb": "Nu Qunnamaa",
+    "admissionsButton": "Odeeffannoo Galmee",
+    "faqButton": "Gaaffii fi Deebii Dubbisi",
+    "officeEyebrow": "Waajjira Mana Barumsaa",
+    "officeTitle": "Odeeffannoo Qunnamtii",
+    "officeDescription": "Bilbila, imeelii, sa'aatii waajjiraa fi geessituun miidiyaa hawaasaa mootummaa yeroo mirkanaa'an ni maxxanamu.",
+    "pendingTitle": "Bal'inni mootummaa eegaa jira",
+    "pendingBody": "Lakkoofsi bilbilaa, teessoon imeelii fi sa'aatiin waajjiraa armaan gadii bakka bu'aa qofa. Odeeffannoo qunnamtii mana barumsaa mootummaa amma hin ta'an.",
+    "details": {
+      "location": {
+        "title": "Iddoo Mana Barumsaa",
+        "note": "Mana barumsaan Buusaa, Itoophiyaa keessa jira."
+      },
+      "phone": {
+        "title": "Lakkoofsa Bilbilaa",
+        "note": "Lakkoofsi bilbilaa mana barumsaa mootummaa asitti dabalama."
+      },
+      "email": {
+        "title": "Teessoo Imeelii",
+        "note": "Teessoon imeelii mana barumsaa mootummaa asitti dabalama."
+      },
+      "hours": {
+        "title": "Sa'aatii Waajjiraa",
+        "note": "Yeroon banamuu waajjira mana barumsaa amma hin mirkanaanne."
+      }
+    },
+    "locationCardTitle": "Iddoo mana barumsaa",
+    "mapNote": "Kaartiin mirkanaa'e yeroo odeeffannoon iddoo mootummaa argame ni dabalama. Amma kaartiin hin embedded ta'ne.",
+    "socialTitle": "Miidiyaa hawaasaa",
+    "socialNote": "Herregoonni mootummaa hin mirkanaanne. Isaan kunneen bakka bu'aa qofa.",
+    "specificTitle": "Deebii addaa barbaadduu?",
+    "specificBody": "Fuulli Gaaffii fi Deebii gaaffiiwwan barnoota, galmee, jireenya barattootaa fi waan weebsaayitiin kun amma godhuu danda'u qabata.",
+    "visitFaq": "Gaaffii fi Deebii Daawwadhu",
+    "resourcesButton": "Qabeenya",
+    "ctaTitle": "Gargaaruuf Asitti Jirra",
+    "ctaDescription": "Qajeelfama galmee fi qabeenya barnootaa ilaalaa, ykn waa'ee mana barumsaa dabalataan barachuuf gara fuula duraa deebi'aa.",
+    "ctaPrimary": "Qajeelfama Galmee",
+    "ctaSecondary": "Gara Manaa Deebi'i"
+  },
+  "contactForm": {
+    "title": "Ergaa Ergi",
+    "description": "Foormii qunnamtii durgoo ilaaluuf dirreewwan armaan gadii guutaa.",
+    "demoTitle": "Foormii agarsiisaa",
+    "demoBody": "Ergaan gara serverii hin ergamu, hin kuufamu. Walqabsiisni duubaa eegaa jira.",
+    "fullName": "Maqaa guutuu",
+    "fullNamePlaceholder": "Maqaa keessan guutuu",
+    "email": "Teessoo imeelii",
+    "emailPlaceholder": "you@example.com",
+    "subject": "Mata duree",
+    "subjectPlaceholder": "Ergaan keessan maal irratti?",
+    "message": "Ergaa",
+    "messagePlaceholder": "Ergaa keessan asitti barreessaa",
+    "submit": "Ergaa galchi",
+    "footnote": "Foormii agarsiisaa kanaan ragaan hin ergamu, hin kuufamu.",
+    "errors": {
+      "fullName": "Maqaa keessan guutuu galchaas.",
+      "emailRequired": "Teessoo imeelii keessan galchaas.",
+      "emailInvalid": "Teessoo imeelii sirrii galchaas.",
+      "subject": "Mata duree galchaas.",
+      "message": "Ergaa qubee 10 ol qabu barreessaa."
+    },
+    "formError": "Utuu itti fufin dirreewwan ibsaman sirreessaa.",
+    "successTitle": "Mirkaneessi darbee jira.",
+    "successBody": "Kun agarsiisa fuula duraa qofa. Ergaan keessan hin ergamne, hin kuufamne. Yeroo duubni walqabatu, foormiin kun ergaa waajjira mana barumsaatti geessuu danda'a."
+  },
+  "faq": {
+    "heroEyebrow": "Gaaffii fi Deebii Yeroo Baay'ee Gaafatamu",
+    "heroTitle": "Deebii Argadhu",
+    "heroAccent": "Waa'ee Mana Barumsaa Keenya",
+    "heroDescription": "Deebii waliigalaa barnoota, galmee, jireenya barattootaa fi akkaataa weebsaayitiin kun hojjechu.",
+    "breadcrumb": "Gaaffii fi Deebii",
+    "contactButton": "Mana Barumsaa Qunnamaa",
+    "admissionsButton": "Qajeelfama Galmee",
+    "browseEyebrow": "Gaaffiiwwan Ilaali",
+    "browseTitle": "Gaaffii fi Deebii",
+    "browseDescription": "Gosa filadhu ykn mata duree barbaadi. Deebii argachuuf gaaffii filadhu.",
+    "searchLabel": "Gaaffii barbaadi",
+    "searchPlaceholder": "Gaaffii ykn deebii barbaadi...",
+    "clearSearch": "Barbaachuu haqi",
+    "allQuestions": "Gaaffiiwwan hunda",
+    "shown": "Gaaffiiwwan mul'atan: {{count}}",
+    "emptyTitle": "Gaaffiin walsimu hin jiru",
+    "emptyDescription": "Jecha barbaachisaa biraa yaalaa ykn gosa biraa filadhaa.",
+    "resetSearch": "Barbaachuu haaromsi",
+    "stillTitle": "Gaaffii dabalataa qabduu?",
+    "stillBody": "Odeeffannoo mootummaa waa'ee galmee, barnoota ykn jireenya barattootaa waajjira mana barumsaa gaafadhaa.",
+    "contactUs": "Nu Qunnamaa",
+    "ctaTitle": "Mana Barumsaa Keenya Ilaali",
+    "ctaDescription": "Sirna barnootaa, qajeelfama galmee fi jireenya barattootaa baradhu.",
+    "ctaPrimary": "Barnoota",
+    "ctaSecondary": "Jireenya Barattootaa",
+    "categories": {
+      "academics": {
+        "title": "Barnoota",
+        "description": "Gaaffiiwwan gosa barnootaa, sadarkaa kutaa, madaallii fi deeggarsa barachuu.",
+        "items": [
+          {
+            "question": "Hachalu Secondary School sadarkaa kutaa kam barsiisa?",
+            "answer": "Mana barumsaan barattoota Kutaa 9–12 tajaajila. Kutaaleen addaa fi gosoonni barnootaa bara barnootaa ammaaf waajjira mana barumsaatiin mirkanaa'uu qabu."
+          },
+          {
+            "question": "Gosoonni barnootaa kamtu jira?",
+            "answer": "Barnootni sadarkaa lammaffaa yeroo baay'ee afaanota, herrega, saayinsii uumamaa, saayinsii hawaasaa, teeknooloojii odeeffannoo fi aartii ykn barnoota qaamaa dabalata. Tarreen gosa barnootaa sirriin fi filannoowwan mana barumsaatiin mirkanaa'u."
+          },
+          {
+            "question": "Adeemsi barattootaa akkamitti madaallama?",
+            "answer": "Madaalliin yeroo baay'ee hojii daree itti fufiinsa qabu qormaata yeroo qabatee wajjin walitti fida. Hoogganummaan mana barumsaa imaammata madaallii fi qabiyyee bara barnootaa tokkoon tokkoof mirkaneessa."
+          },
+          {
+            "question": "Barattoonni Kutaa 12 qormaata biyoolessaaf akkamitti qophaa'u?",
+            "answer": "Qophiin Kutaa 12 beekumsa gosa barnootaa cimsuu, gaafannoo fi shaakala qormaataa irratti xiyyeeffata. Bal'inni sagantaa gaafannoo mootummaa mana barumsaatiin mirkanaa'uu qaba."
+          }
+        ]
+      },
+      "admissions": {
+        "title": "Galmee",
+        "description": "Qajeelfama waliigalaa maatii mana barumsaa makamuuf qophaa'aniif.",
+        "items": [
+          {
+            "question": "Maatiin adeemsa galmee akkamitti jalqabuu danda'a?",
+            "answer": "Duraan waajjira mana barumsaa qunnamanii galmee ammaa, ulaagaa fi iddoo jiru mirkaneessaa. Waajjirri tarkaanfiiwwan mootummaa utuu unkaan hin galchiin dura ibsuu danda'a."
+          },
+          {
+            "question": "Unkaaleen kamtu barbaachisa?",
+            "answer": "Tarreen unkaalee dhumaa weebsaayitii kana irratti hin maxxanamne. Maatiin orijinaalii fi koppii qopheessuun dura waajjira mana barumsaa tarree mootummaa gaafachuu qabu."
+          },
+          {
+            "question": "Qormaata seenaa jiraa?",
+            "answer": "Ulaagaan madaallii iddoo ykn qormaata seenaa kamiyyuu hoogganummaa mana barumsaatiin mirkanaa'a. Fuulli kun hanga odeeffannoo mootummaa argametti qormaata hin beeksisu."
+          },
+          {
+            "question": "Guyyaan fi kaffaltiin galmee maxxanfameeraa?",
+            "answer": "Guyyaan galmee, kaffaltiin fi qindeessaan kaffaltii asitti hin mirkanaanne. Odeeffannoo mootummaa ammaaf waajjira mana barumsaa qunnamaa."
+          }
+        ]
+      },
+      "school-life": {
+        "title": "Jireenya Mana Barumsaa",
+        "description": "Sochiiwwan daree booda fi akkaataa hawaasa mana barumsaa qunnamtii.",
+        "items": [
+          {
+            "question": "Kilabii fi sochiiwwan kamtu jira?",
+            "answer": "Kilabiin fi waldaan fedhii barnootaa, aadaa, ispoortii fi hawaasaa deeggaruu danda'u. Tarreen kilabii socho'aa ammaa erga mana barumsaatiin mirkanaa'e booda maxxanama."
+          },
+          {
+            "question": "Barattoonni ispoortii keessatti akkamitti hirmaachuu danda'u?",
+            "answer": "Carraan ispoortii fi boqonnaa sagantaa fi iddoo mana barumsaa irratti hundaa'a. Barattoonni fi maatiin sagantaa ammaa waajjira mana barumsaa gaafachuu qabu."
+          },
+          {
+            "question": "Mana barumsaan beeksisa akkamitti qoodda?",
+            "answer": "Weebsaayitiin kun kutaa Oduu fi Taateewwan agarsiisaaf qaba. Beeksisni mana barumsaa mootummaa yeroo hunda waajjira mana barumsaa fi karaa mootummaatiin mirkanaa'uu qaba."
+          }
+        ]
+      },
+      "website": {
+        "title": "Weebsaayitii fi Deeggarsa",
+        "description": "Waan weebsaayitiin ammaa godhuu danda'u fi hin danda'ne.",
+        "items": [
+          {
+            "question": "Foormiin qunnamtii ergaa mana barumsaatti ergaa?",
+            "answer": "Lakki. Foormiin qunnamtii agarsiisa fuula duraa; ergaa hin ergu, hin kuusu. Yeroo odeeffannoon qunnamtii waajjira mana barumsaa mootummaa maxxanfame fayyadamaa."
+          },
+          {
+            "question": "Portalii seenaa online socho'aa jiraa?",
+            "answer": "Fuulli seenaa jira, garuu mirkaneessi online amma hin walqabsiifamne. Barattoonni fi hojjettoonni qajeelfama waajjira mana barumsaa hordofuu qabu."
+          },
+          {
+            "question": "Oduun jiran beeksisa mana barumsaa mootummaa ti?",
+            "answer": "Oduun amma mul'atan qabiyyee agarsiisaa ifatti ibsame agarsiisaaf. Oduun mootummaa yeroo odeeffannoon mirkanaa'e kennametti isaan bakka bu'a."
+          },
+          {
+            "question": "Rakkoo weebsaayitii kanaa akkamitti gabaasuu danda'a?",
+            "answer": "Yeroo odeeffannoon qunnamtii mootummaa argame waajjira mana barumsaa qunnamaa. Weebsaayitiin ofii isaa amma gaaffii deeggarsaa hin sassaabu."
+          }
+        ]
+      }
+    }
+  },
+  "resources": {
+    "heroEyebrow": "Buusaa fi Qabeenya",
+    "heroTitle": "Unkaalee fi",
+    "heroAccent": "Meeshaa Barnootaa",
+    "heroDescription": "Bakka tokko unkaalee galmee, qabeenya barattootaa, meeshaa barnootaa fi unkaalee mana barumsaa yeroo argaman keessatti.",
+    "breadcrumb": "Buusaa fi Qabeenya",
+    "requestButton": "Unkaa Gaafadhu",
+    "admissionsButton": "Qajeelfama Galmee",
+    "demoTitle": "Faayiliin amma hin jiru",
+    "demoBody": "Unkaaleen fi meeshaan barnootaa mootummaa weebsaayitii kanaan hin kennamne. Mallattoon buusaa bakka bu'aa hin argamu ta'ee agarsiifama; faayilii kamiyyuu wajjin hin walqabatu.",
+    "libraryEyebrow": "Mana Qabeenya",
+    "libraryTitle": "Kutaalee Jiran Ilaali",
+    "libraryDescription": "Qabeenyi maatii, barattootaa fi hojjettootaaf damee afuritti qindaa'e.",
+    "notAvailable": "Hin jiru",
+    "fileNotPublished": "Faayiliin kun amma hin maxxanamne",
+    "needTitle": "Amma unkaa barbaadduu?",
+    "needBody": "Unkaalee, tarree ykn meeshaa barnootaa ammaa akkamitti argachuu danda'an waajjira mana barumsaa gaafadhaa. Unkaaleen mootummaa yeroo hunda kallattiin mana barumsaa irraa dhufuu qabu.",
+    "contactOffice": "Waajjira Qunnamaa",
+    "admissions": "Galmee",
+    "ctaTitle": "Of Amanaan Qophaa'i",
+    "ctaDescription": "Utuu unkaaleen mootummaa qophaa'aa jiranii qajeelfama galmee fi durgoo barnootaa dubbisaa.",
+    "ctaPrimary": "Barnoota Ilaali",
+    "ctaSecondary": "Mana Barumsaa Qunnamaa",
+    "sections": {
+      "admission-documents": {
+        "title": "Unkaalee Galmee",
+        "description": "Unkaaleen fi tarreen galmee mootummaa yeroo mana barumsaan gadhiise asitti maxxanamu.",
+        "items": [
+          {
+            "name": "Unkaa iyyata galmee",
+            "note": "Unkaan mootummaa amma hin maxxanamne"
+          },
+          {
+            "name": "Tarree unkaalee",
+            "note": "Tarreen mana barumsaatiin mirkanaa'uu qaba"
+          }
+        ]
+      },
+      "student-resources": {
+        "title": "Qabeenya Barattootaa",
+        "description": "Deeggarsa barachuu fi meeshaan dubbisuu yeroo qabeenyi mirkanaa'e argamu ni dabalama.",
+        "items": [
+          {
+            "name": "Qajeelfama dandeettii barachuu",
+            "note": "Qophaa'aa jira"
+          },
+          {
+            "name": "Tarree dubbisuu fi gaafannoo",
+            "note": "Amma hin maxxanamne"
+          }
+        ]
+      },
+      "academic-materials": {
+        "title": "Meeshaalee Barnootaa",
+        "description": "Qajeelfamni gosa barnootaa fi meeshaan gaafannoo erga faayiliin mootummaa kennametti asitti tarreeffamu.",
+        "items": [
+          {
+            "name": "Qajeelfama gaafannoo gosa barnootaa",
+            "note": "Amma hin maxxanamne"
+          },
+          {
+            "name": "Paakkee qophii qormaataa",
+            "note": "Amma hin maxxanamne"
+          }
+        ]
+      },
+      "school-forms": {
+        "title": "Unkaalee Mana Barumsaa",
+        "description": "Unkaaleen mana barumsaa guyyuu erga mana barumsaan gosa ammaa mirkaneessetti asitti argamu.",
+        "items": [
+          {
+            "name": "Unkaa odeeffannoo barataa",
+            "note": "Unkaan mootummaa amma hin maxxanamne"
+          },
+          {
+            "name": "Unkaa hayyama maatii ykn guddifataa",
+            "note": "Unkaan mootummaa amma hin maxxanamne"
+          }
+        ]
+      }
+    }
+  },
+  "calendar": {
+    "heroEyebrow": "Kalendarii Mana Barumsaa",
+    "heroTitle": "Jireenya Mana Barumsaa",
+    "heroAccent": "Karoorfadhu",
+    "heroDescription": "Ilaalcha ji'a ji'aan sochiiwwan mana barumsaa. Taateewwan hundi ragaa agarsiisaa; guyyaa mana barumsaa mootummaa miti.",
+    "breadcrumb": "Kalendarii Mana Barumsaa",
+    "newsButton": "Oduu fi Taateewwan",
+    "confirmButton": "Waajjira Wajjin Mirkaneessi",
+    "demoTitle": "Kalendarii agarsiisaa",
+    "demoBody": "Taateewwan kunneen fakkeenya agarsiisaaf. Guyyaan barnootaa, ayyaanni fi taateewwan mana barumsaa mootummaa amma hin maxxanamne.",
+    "monthlyEyebrow": "Ilaalcha Ji'aa",
+    "monthlyTitle": "Kalendarii Mana Barumsaa",
+    "monthlyDescription": "Ji'oota gidduu socho'uuf mallattoo fayyadami, ykn taateewwan isaa ilaaluuf guyyaa filadhu.",
+    "previousMonth": "Ji'a duraa",
+    "nextMonth": "Ji'a itti aanu",
+    "today": "Har'a",
+    "weekdays": ["San", "Maa", "Ibr", "Kib", "Kam", "Jim", "Sanb"],
+    "legendDemo": "Guyyaa taatee agarsiisaa",
+    "legendToday": "Har'a",
+    "legendSelected": "Filatame",
+    "selectedDate": "Guyyaa filatame",
+    "thisMonth": "Ji'a kana",
+    "clear": "Haqi",
+    "eventsIn": "Taateewwan {{month}} keessa jiran",
+    "demo": "Agarsiisaa",
+    "emptyDateTitle": "Guyyaa kana taateen agarsiisaa hin jiru",
+    "emptyMonthTitle": "Ji'a kana taateen agarsiisaa hin jiru",
+    "emptyDescription": "Ji'a ykn guyyaa biraa yaali. Guyyaan kalendarii mana barumsaa mootummaa yeroo mirkanaa'e ni dabalama.",
+    "viewNextMonth": "Ji'a itti aanu ilaali",
+    "footnote": "Taateewwan kalendarii ragaa agarsiisaa. Guyyaa mootummaa hunda waajjira mana barumsaatiin mirkaneessi.",
+    "ctaTitle": "Odeeffannoo Hordofuu Barbaadduu?",
+    "ctaDescription": "Haaromsa oduu agarsiisaa dubbisi galaarii mana barumsaa ilaali.",
+    "ctaPrimary": "Oduu fi Taateewwan",
+    "ctaSecondary": "Mana Barumsaa Qunnamaa",
+    "events": {
+      "study-skills-demo": {
+        "title": "Sessiina Dandeettii Barachuu Kutaa 9",
+        "time": "9:00 ganama",
+        "location": "Galma Walga'ii",
+        "description": "Taatee agarsiisaa: sessiina fakkeenyaa qindeessuu, amala gaafannoo fi of amanuu daree irratti."
+      },
+      "parent-consultation-demo": {
+        "title": "Marii Maatii fi Barsiisaa",
+        "time": "9:00 ganama",
+        "location": "Kaampasii Mana Barumsaa",
+        "description": "Taatee agarsiisaa: marii fakkeenyaa maatii fi barsiisaa waa'ee adeemsa barataa."
+      },
+      "community-meeting-demo": {
+        "title": "Walga'ii Hawaasa Mana Barumsaa",
+        "time": "2:00 waaree booda",
+        "location": "Galma Walga'ii",
+        "description": "Taatee agarsiisaa: walga'ii fakkeenyaa barattoota, hojjettoota fi maatiif."
+      },
+      "science-exhibition-demo": {
+        "title": "Agarsiisa Saayinsii fi Kalaqaa",
+        "time": "10:00 ganama",
+        "location": "Galma Walga'ii",
+        "description": "Taatee agarsiisaa: agarsiisa fakkeenyaa qorannoo barattootaa fi pirojektii kalaqaa."
+      },
+      "assessment-planning-demo": {
+        "title": "Karoora Madaallii Walmakaa",
+        "time": "8:30 ganama",
+        "location": "Kutaa Hojjettootaa",
+        "description": "Taatee agarsiisaa: sessiina karoora fakkeenyaa yeroo madaallii walmakaaf."
+      },
+      "sports-day-demo": {
+        "title": "Guyyaa Ispoortii Kutaalee Gidduu",
+        "time": "8:30 ganama",
+        "location": "Dirree Mana Barumsaa",
+        "description": "Taatee agarsiisaa: guyyaa fakkeenyaa ispoortii garee fi sochii boqonnaa."
+      },
+      "clubs-showcase-demo": {
+        "title": "Agarsiisa Kilabii fi Waldaa",
+        "time": "3:00 waaree booda",
+        "location": "Dirree Mana Barumsaa",
+        "description": "Taatee agarsiisaa: agarsiisa fakkeenyaa kilabii barattootaa fi fedhii waloo."
+      },
+      "culture-day-demo": {
+        "title": "Guyyaa Aadaa fi Seenaa",
+        "time": "9:00 ganama",
+        "location": "Dirree Mana Barumsaa",
+        "description": "Taatee agarsiisaa: ayyaana fakkeenyaa aadaa, muuziqaa, afaanii fi hawaasaa."
+      },
+      "career-guidance-demo": {
+        "title": "Sessiina Qajeelfama Hojii",
+        "time": "10:00 ganama",
+        "location": "Galma Walga'ii",
+        "description": "Taatee agarsiisaa: sessiina fakkeenyaa karaa fuulduraa fi filannoo barnootaa."
+      },
+      "reading-week-demo": {
+        "title": "Torbee Dubbisaa fi Mana Kitaabaa",
+        "time": "Guutuu guyyaa",
+        "location": "Mana Kitaabaa Mana Barumsaa",
+        "description": "Taatee agarsiisaa: torbee fakkeenyaa dubbisuu fi barachuu of danda'e kabaju."
+      },
+      "parent-evening-demo": {
+        "title": "Galabaa Odeeffannoo Maatii",
+        "time": "5:00 waaree booda",
+        "location": "Galma Walga'ii",
+        "description": "Taatee agarsiisaa: galabaa fakkeenyaa odeeffannoo mana barumsaa maatii wajjin qooddachuuf."
+      }
+    }
+  },
+  "studentLife": {
+    "heroEyebrow": "Jireenya Barattootaa",
+    "heroTitle": "Daree Booda",
+    "heroAccent": "Waan Dabalataa",
+    "heroDescription": "Jireenyi mana barumsaa sochiiwwan, ispoortii, kilabii, aadaa fi hawaasa deeggarsa kan barattoonni barnoota booda akka guddatan gargaaru dabalata.",
+    "breadcrumb": "Jireenya Barattootaa",
+    "galleryButton": "Suuraa Ilaali",
+    "contactButton": "Mana Barumsaa Qunnamaa",
+    "introEyebrow": "Barnoota Booda",
+    "introTitle": "Hawaasa barattoonni keessatti argaman",
+    "introP1": "Jireenyi barattootaa Hachalu Secondary School hirmaannaa barattoota, barsiisota, maatii fi hawaasa bal'aatiin bocama. Sochiiwwan daree booda barattoonni of amanuu, fedhii argachuu fi hiriyyummaa dheeraa uumuuf gargaaruu danda'u.",
+    "introP2": "Kutaaleen armaan gadii gosa carraa hawaasni mana barumsaa kennuu danda'u ibsu. Kilabiin, sagantaan fi iddoon addaa erga mana barumsaatiin mirkanaa'an booda maxxanamu.",
+    "browseGallery": "Galaarii Ilaali",
+    "seeCalendar": "Kalendarii Mana Barumsaa Ilaali",
+    "artworkNote": "Fakkii agarsiisaa — suuraan mana barumsaa mootummaa isaan bakka bu'u.",
+    "sectionsEyebrow": "Hawaasa Mana Barumsaa",
+    "sectionsTitle": "Damee Jireenya Barattootaa",
+    "sectionsDescription": "Carraa hirmaannaa, kalaqaa, fayyaa fi hawaasaa.",
+    "demoTitle": "Qabiyyee yaaduma",
+    "demoBody": "Ibsi kunneen waliigalaa fi akka yaadumaatti ifatti ibsamaniiru. Kilabii, ispoortii fi sochiiwwan ammaa waajjira mana barumsaatiin mirkaneessaa.",
+    "sections": {
+      "activities": {
+        "title": "Sochiiwwan Barattootaa",
+        "description": "Jireenyi mana barumsaa barnoota booda sochiiwwan barattoonni fedhii argachuu, of amanuu fi warra kaanii wajjin hojjechuuf gargaaran dabalata.",
+        "highlights": [
+          "Pirojektii fi taateewwan mana barumsaa keessatti gumaachuuf carraa",
+          "Hoogganummaa fi hojii garee guddisuuf bakka",
+          "Barachuu hawaasa mana barumsaa wajjin walqabsiisu sochiiwwan"
+        ]
+      },
+      "sports": {
+        "title": "Ispoortii fi Boqonnaa",
+        "description": "Sochiin qaamaa fayyaa, naamusaa fi hafuura garee deeggara. Carraan ispoortii sagantaa mana barumsaa fi iddoo jiru irratti hundaa'a.",
+        "highlights": [
+          "Tapha garee fi dorgommii hiriyyaa",
+          "Fayyaa qaamaa, sochii fi amala fayya qabeessa",
+          "Mana barumsaa kabajaan fi kabajaadhaan bakka bu'uu"
+        ]
+      },
+      "clubs": {
+        "title": "Kilabii fi Waldaa",
+        "description": "Kilabiin barattootaaf bakka fedhii qooddachuu, wal irraa barachuu fi sochii hawaasa mana barumsaatiin hoogganamu keessatti hirmaachuuf kenna.",
+        "highlights": [
+          "Garee barnootaa fi fedhii gosa barnootaa",
+          "Pirojektii tajaajila fi hawaasaaf yaadamu",
+          "Dandeettii kalaqaa fi hojii ijaaruu"
+        ]
+      },
+      "culture": {
+        "title": "Sochiiwwan Aadaa",
+        "description": "Jireenyi aadaa afaan, muuziqaa, aadaa fi eenyummaa waloo hawaasa mana barumsaa kabaja.",
+        "highlights": [
+          "Muuziqaa, agarsiisa fi ibsa kalaqaa",
+          "Ayyaana maatii fi barattoota walitti fidu",
+          "Aadaa hawaasa mana barumsaa keessa jiru kabajuu"
+        ]
+      },
+      "community": {
+        "title": "Hawaasa Mana Barumsaa",
+        "description": "Barattoonni, barsiistonni, maatiin fi hawaasni bal'aan naannoo mana barumsaa deeggaru uumuuf gumaachu.",
+        "highlights": [
+          "Barattoota fi hojjettoota gidduu tumsa",
+          "Maatii wajjin qunnamtii",
+          "Kutannoo kabajaa fi itti gaafatamummaa waloo"
+        ]
+      }
+    },
+    "moments": {
+      "sports": {
+        "alt": "Fakkii agarsiisaa barattoota ispoortii mana barumsaa keessatti hirmaachaa jiran.",
+        "label": "Ispoortii fi boqonnaa"
+      },
+      "culture": {
+        "alt": "Fakkii agarsiisaa agarsiisa aadaa mana barumsaa.",
+        "label": "Aadaa fi agarsiisa"
+      },
+      "environment": {
+        "alt": "Fakkii agarsiisaa naannoo mana barumsaa.",
+        "label": "Naannoo mana barumsaa waloo"
+      }
+    },
+    "galleryTitle": "Jireenya Mana Barumsaa Suuraan Ilaali",
+    "galleryDescription": "Galaariin suuraa agarsiisaa sochiiwwan, daree barnootaa, ispoortii, aadaa fi naannoo mana barumsaa sassaaba.",
+    "openGallery": "Galaarii Bani",
+    "ctaTitle": "Hawaasa Mana Barumsaa Keenya Keessatti Hirmaadhu",
+    "ctaDescription": "Qajeelfama galmee, barnoota fi kalendarii mana barumsaa ilaali.",
+    "ctaPrimary": "Galmee",
+    "ctaSecondary": "Barnoota"
+  },
+  "privacy": {
+    "heroEyebrow": "Imaammata Dhuunfaa",
+    "heroTitle": "Iccitii Keessan",
+    "heroAccent": "fi Weebsaayitii Kana",
+    "heroDescription": "Unkaa imaammata dhuunfaa yaaduma akkaataa weebsaayitiin agarsiisaa ammaa odeeffannoo itti qabatu ibsu.",
+    "breadcrumb": "Imaammata Dhuunfaa",
+    "contactButton": "Mana Barumsaa Qunnamaa",
+    "demoTitle": "Imaammata yaaduma — gamaaggama barbaacha",
+    "demoBody": "Kun unkaa waliigalaa qofa, imaammata seeraa mirkanaa'e miti. Hoogganummaan mana barumsaa gamaaggamee afaan mootummaadhaan bakka bu'uu qaba.",
+    "statusLabel": "Haala imaammataa:",
+    "statusValue": "Unkaa yaaduma",
+    "reviewedLabel": "Yeroo dhumaa gamaaggame:",
+    "reviewedValue": "Mirkanaa'uuf jira",
+    "sections": [
+      {
+        "title": "1. Ilaalcha waliigalaa",
+        "body": [
+          "Imaammanni dhuunfaa kun unkaa yaaduma weebsaayitii Hachalu Secondary School. Akkaataa weebsaayitiin kun amma odeeffannoo itti qabatu fi yeroo amaloonni dabalataa dabalatan maal jijjiiramuu danda'u ibsa.",
+          "Imaammanni kun amma hoogganummaa mana barumsaatiin hin gamaaggamne, hin mirkanaanne. Imaammanni dhumaa sirna mootummaa mana barumsaa fi ulaagaa barbaachisaa kamiyyuu mul'isuu qaba."
+        ]
+      },
+      {
+        "title": "2. Odeeffannoo weebsaayitiin kun qabatu",
+        "body": [
+          "Weebsaayitiin ammaa agarsiisa fuula duraa. Herrega fayyadamaa, galmee online, ergaa geessuu ykn kuusaa walqabate hin kennu.",
+          "Jijjiiraan afaan afaan filatame browser keessan keessatti lokal ta'ee kuusa, filannoon keessan akka yaadatamuuf. Filannoon kun mana barumsaatti hin ergamu.",
+          "Weebsaayitiin kun cookies beeksisa ykn xiinxalaa ofii isaa karoorsuuf hin yaalu. Naannoon hosting odeeffannoo gaaffii teeknikii baramaa qabatuu danda'a.",
+          "Foormiin qunnamtii galtee browser keessatti mirkaneessa, garuu odeeffannoo barreessitan hin ergu, hin kuusu. Odeeffannoo dhuunfaa qabu itti hin fayyadaminaa."
+        ]
+      },
+      {
+        "title": "3. Odeeffannoon akkamitti itti fayyadamuu danda'a",
+        "body": [
+          "Yoo foormiin online, herregni ykn amaloonni qunnamtii gara fuulduraa dabalatan, odeeffannoon gaaffii deebisuu, bulchiinsa mana barumsaa deeggaruu ykn tajaajila gaafatame kennuuf itti fayyadamuu danda'a.",
+          "Itti fayyadama odeeffannoo dhuunfaa gara fuulduraa kamiyyuu kaayyoo mana barumsaa dhugaa qofaan daangessuu, fayyadamtootaaf ifatti ibsuu fi imaammata mana barumsaa mirkanaa'een bulchuu qaba."
+        ]
+      },
+      {
+        "title": "4. Kuusaa fi nageenya",
+        "body": [
+          "Yaadumni kun iddoo kuusaa, yeroo qabachuu ykn sagantaa nageenya murtaa'e hin ibsu, sababiin isaas qindeessaan kunneen hin mirkanaanne.",
+          "Odeeffannoon dhuunfaa kamiyyuu utuu online hin sassaabamin dura, manni barumsaa akkamitti akka kuufamu, eenyu akka arguu danda'u, yeroo hangamfaa akka qabamu fi eegumsi maal akka jiru mirkaneessuu qaba."
+        ]
+      },
+      {
+        "title": "5. Foormii qunnamtii",
+        "body": [
+          "Foormiin qunnamtii agarsiisa qofa. Ergaa mana barumsaatti hin ergu, galtee hin olkaa'u. Ergaan milkaa'ina foormii irratti mul'atu galtee fuula duraa qofa akka darbee mirkaneessa.",
+          "Odeeffannoon qunnamtii mootummaa fi mala nageenya qabu ergaa itti erguun mana barumsaatiin maxxanfamuu qaba, utuu foormiin tajaajila duubaa wajjin hin walqabatin."
+        ]
+      },
+      {
+        "title": "6. Geessituu fi tajaajila qaama sadaffaa",
+        "body": [
+          "Geessituun miidiyaa hawaasaa bakka bu'aa yoo ta'an hin socho'an. Yoo miidiyaan hawaasaa mootummaa ykn tajaajilli qaama sadaffaa booda dabalatan, tajaajilli sun imaammata dhuunfaa mataa isaa qabaata.",
+          "Weebsaayitiin kun amma kaartaa, tajaajila xiinxalaa ykn tajaajila miidiyaa alaa hin embedded godhu. Embedding gara fuulduraa kamiyyuu utuu hin maxxanamin gamaaggamuu qaba."
+        ]
+      },
+      {
+        "title": "7. Barattoota fi maatii",
+        "body": [
+          "Weebsaayitiin kun odeeffannoo waliigalaa mana barumsaa barattoota, maatii fi hawaasa wajjin qooddachuuf qophaa'e.",
+          "Fooyya'iinsi gara fuulduraa odeeffannoo barataa sassaabu eeyyama, argamuu fi eegumsa barbaachisaa imaammata mootummaa mana barumsaa wajjin deeggaruu qaba."
+        ]
+      },
+      {
+        "title": "8. Jijjiirama imaammata kanaa",
+        "body": [
+          "Unkaa kun yeroo weebsaayitiin amaloota haaraa argatu ykn yeroo mana barumsaan imaammata dhuunfaa mootummaa mirkaneessu ni haaromfama.",
+          "Manni barumsaa fuula kana yeroo yeroon gamaaggamuu fi guyyaa gosa dhumaa mirkanaa'e yeroo argame maxxansuu qaba."
+        ]
+      },
+      {
+        "title": "9. Qunnamtii",
+        "body": [
+          "Gaaffiin waa'ee imaammata yaaduma kanaa yeroo odeeffannoon qunnamtii mootummaa maxxanfame waajjira mana barumsaatti qajeelchuu qaba.",
+          "Lakkoofsi bilbilaa, teessoon imeelii fi sa'aatiin waajjiraa bakka biraa weebsaayitii kana irratti mul'atan bakka bu'aa qofa; mana barumsaatiin mirkanaa'uu qabu."
+        ]
+      }
+    ],
+    "notesEyebrow": "Yaadannoo Imaammataa",
+    "notesTitle": "Utuu Imaammanni Kun Hin Maxxanamin",
+    "notesDescription": "Manni barumsaa qabiyyee armaan gadii mirkaneessee, unkaa yaaduma kana barruu mirkanaa'een bakka bu'uu qaba.",
+    "notes": [
+      "Foormiin online ykn herregni fayyadamaa dabalamaa jiraa mirkaneessi.",
+      "Qindeessaa kuusaa, qabachuu fi argamuu mirkanaa'e ibsi.",
+      "Odeeffannoo qunnamtii mootummaa gaaffii dhuunfaaaf maxxansi.",
+      "Ulaagaa seeraa ykn damee barnootaa barbaachisaa kamiyyuu gamaaggami."
+    ],
+    "backHome": "Gara Manaa Deebi'i",
+    "contact": "Mana Barumsaa Qunnamaa"
+  },
+  "login": {
+    "portalLabel": "PORTALII MANA BARUMSAA",
+    "welcome": "Baga gara hawaasa barachuu keessanii deebitan.",
+    "intro": "Beeksisa mana barumsaa, qabeenya barnootaa fi namoota Hachalu Secondary bakka barachuu gaarii godhan wajjin wal qunnamuuf seenaa.",
+    "points": [
+      "Beeksisa fi oduu mana barumsaa",
+      "Qabeenya fi odeeffannoo barnootaa",
+      "Deeggarsa waajjira mana barumsaa"
+    ],
+    "footer": "Buusaa, Itoophiyaa · Kaayyoon barachuu",
+    "backHome": "Gara manaa deebi'i",
+    "heading": "Baga Deebitan",
+    "subheading": "Itti fufuuf herrega mana barumsaa keessaniin seenaa.",
+    "emailLabel": "Teessoo imeelii",
+    "emailPlaceholder": "you@example.com",
+    "passwordLabel": "Jecha darbii",
+    "passwordPlaceholder": "Jecha darbii keessan galchaa",
+    "showPassword": "Jecha darbii agarsiisi",
+    "hidePassword": "Jecha darbii dhoksi",
+    "remember": "Na yaadadhu",
+    "forgot": "Jecha darbii dagataniittuu?",
+    "forgotTitle": "Haaromsi jecha darbii waajjira mana barumsaatiin hojjetama",
+    "signIn": "Seeni",
+    "errors": {
+      "emailRequired": "Teessoo imeelii keessan galchaas.",
+      "emailInvalid": "Teessoo imeelii sirrii galchaas.",
+      "passwordRequired": "Jecha darbii keessan galchaas."
+    },
+    "notice": "Seeni online amma hin jiru. Herrega argachuuf waajjira mana barumsaa qunnamaa.",
+    "footnote": "Haaromsi jecha darbii fi deeggarsi herrega waajjira mana barumsaatiin hojjetama.",
+    "portalAria": "Seensa portalii mana barumsaa"
+  },
+  "notFound": {
+    "title": "Fuulni Hin Argamne",
+    "description": "Fuulli barbaaddan hin jiru ykn qaxxaamura ta'eera. Hachalu Secondary School sakatta'uu itti fufuuf geessituu armaan gadii fayyadamaa.",
+    "home": "Gara Manaa Deebi'i",
+    "contact": "Mana Barumsaa Qunnamaa",
+    "school": "Hachalu Secondary School"
+  },
+  "school": {
+    "pending": "Odeeffannoon mootummaa ni dhiyaata.",
+    "toBeUpdated": "Haaromsuuf jira.",
+    "labels": {
+      "history": "Seenaa Mana Barumsaa",
+      "mission": "Ergama",
+      "vision": "Mul'ata",
+      "coreValues": "Duudhaa Ijoo",
+      "leadership": "Hoogganummaa Mana Barumsaa",
+      "facilities": "Iddoo fi Meeshaalee Mana Barumsaa",
+      "contact": "Odeeffannoo Qunnamtii Mootummaa",
+      "admissionRequirements": "Ulaagaa Galmee",
+      "academicInformation": "Odeeffannoo Barnootaa",
+      "achievements": "Milkaa'ina Mana Barumsaa"
+    }
+  },
+  "imageSlots": {
+    "title": "Suuraa mana barumsaa mootummaa",
+    "description": "Bakkeewwan suuraa mootummaa Hachalu Secondary School yaadaman. Hanga suuraan dhugaa mana barumsaatiin kennametti fakkii bakka bu'aa mul'ata.",
+    "status": "Suuraan mootummaa eegaa jira",
+    "slots": {
+      "school-building": {
+        "label": "Ijaarsa mana barumsaa",
+        "alt": "Fakkii bakka bu'aa suuraa mootummaa ijaarsa mana barumsaa."
+      },
+      "school-compound": {
+        "label": "Dirree mana barumsaa",
+        "alt": "Fakkii bakka bu'aa suuraa mootummaa dirree mana barumsaa."
+      },
+      "classrooms": {
+        "label": "Daree barnootaa",
+        "alt": "Fakkii bakka bu'aa suuraa mootummaa daree barnootaa."
+      },
+      "students-learning": {
+        "label": "Barattoota barachaa jiran",
+        "alt": "Fakkii bakka bu'aa suuraa mootummaa barattoota barachaa jiran."
+      },
+      "teachers-teaching": {
+        "label": "Barsiisota barsiisaa jiran",
+        "alt": "Fakkii bakka bu'aa suuraa mootummaa barsiisota barsiisaa jiran."
+      },
+      "sports-activities": {
+        "label": "Sochiiwwan ispoortii",
+        "alt": "Fakkii bakka bu'aa suuraa mootummaa sochiiwwan ispoortii."
+      },
+      "cultural-activities": {
+        "label": "Sochiiwwan aadaa",
+        "alt": "Fakkii bakka bu'aa suuraa mootummaa sochiiwwan aadaa."
+      },
+      "school-events": {
+        "label": "Taateewwan mana barumsaa",
+        "alt": "Fakkii bakka bu'aa suuraa mootummaa taateewwan mana barumsaa."
+      }
+    }
+  }
+}

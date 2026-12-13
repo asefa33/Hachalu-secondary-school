@@ -1,0 +1,1515 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "academics": "Academics",
+    "admissions": "Admissions",
+    "news": "News & Events",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "more": "More",
+    "faq": "FAQ",
+    "resources": "Resources",
+    "calendar": "Calendar",
+    "studentLife": "Student Life",
+    "privacy": "Privacy Policy",
+    "login": "Login",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "common": {
+    "language": "Language",
+    "readMore": "Read More",
+    "viewAll": "View All",
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us",
+    "backHome": "Back to Home",
+    "search": "Search",
+    "demo": "Demonstration content",
+    "demoContent": "This is demonstration content for layout preview.",
+    "comingSoon": "Coming soon",
+    "download": "Download",
+    "notAvailable": "Not available",
+    "all": "All",
+    "noResults": "No results found",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next",
+    "backToTop": "Back to top",
+    "pending": "Pending",
+    "toBeConfirmed": "To be confirmed",
+    "demoArticle": "Demo article",
+    "demoEvent": "Demo event",
+    "demoArtwork": "Demo artwork",
+    "schoolOffice": "School Office",
+    "officialInfoPending": "Official information will be provided.",
+    "requiredField": "Required"
+  },
+  "a11y": {
+    "primaryNavigation": "Primary navigation",
+    "mobileNavigation": "Mobile navigation",
+    "breadcrumb": "Breadcrumb",
+    "schoolHome": "Hachalu Secondary School home",
+    "mainNavigation": "Main navigation"
+  },
+  "site": {
+    "location": "Buusaa, Ethiopia",
+    "grades": "Grades 9–12",
+    "phonePending": "Phone number to be added",
+    "emailPending": "Email address to be added",
+    "officeHoursPending": "Office hours to be confirmed",
+    "socialPending": "Official link to be added",
+    "tagline": "Learning with purpose"
+  },
+  "seo": {
+    "siteName": "Hachalu Secondary School",
+    "home": {
+      "title": "Hachalu Secondary School | Buusaa, Ethiopia",
+      "description": "Official website of Hachalu Secondary School in Buusaa, Ethiopia. Explore academics, admissions, news, gallery, resources and student life."
+    },
+    "about": {
+      "title": "About the School | Hachalu Secondary School",
+      "description": "Learn about Hachalu Secondary School in Buusaa, Ethiopia: its educational purpose, values, leadership structure and facilities."
+    },
+    "academics": {
+      "title": "Academics | Hachalu Secondary School",
+      "description": "Explore the secondary academic programme at Hachalu Secondary School, from Grade 9 foundations to Grade 12 examination preparation."
+    },
+    "admissions": {
+      "title": "Admissions | Hachalu Secondary School",
+      "description": "General admission guidance for families joining Hachalu Secondary School in Buusaa, Ethiopia. Official dates and requirements are confirmed by the school office."
+    },
+    "news": {
+      "title": "News & Events | Hachalu Secondary School",
+      "description": "School news, announcements and upcoming events from Hachalu Secondary School. Demonstration articles are clearly labelled."
+    },
+    "newsArticle": {
+      "title": "{{title}} | Hachalu Secondary School",
+      "description": "{{excerpt}}"
+    },
+    "gallery": {
+      "title": "Gallery | Hachalu Secondary School",
+      "description": "A gallery of school activities, classrooms, sports, culture, events and the school environment at Hachalu Secondary School."
+    },
+    "contact": {
+      "title": "Contact | Hachalu Secondary School",
+      "description": "Contact the Hachalu Secondary School office in Buusaa, Ethiopia. Official phone, email and office hours are pending confirmation."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions | Hachalu Secondary School",
+      "description": "Answers to common questions about academics, admissions, school life and this website."
+    },
+    "resources": {
+      "title": "Downloads & Resources | Hachalu Secondary School",
+      "description": "Admission documents, student resources, academic materials and school forms for the Hachalu Secondary School community."
+    },
+    "calendar": {
+      "title": "School Calendar | Hachalu Secondary School",
+      "description": "A month-by-month demonstration calendar for Hachalu Secondary School. Official dates are confirmed by the school office."
+    },
+    "studentLife": {
+      "title": "Student Life | Hachalu Secondary School",
+      "description": "Activities, sports, clubs, culture and community life at Hachalu Secondary School."
+    },
+    "privacy": {
+      "title": "Privacy Policy | Hachalu Secondary School",
+      "description": "Draft privacy policy for the Hachalu Secondary School website."
+    },
+    "login": {
+      "title": "Login | Hachalu Secondary School",
+      "description": "School portal sign-in page for the Hachalu Secondary School community."
+    },
+    "notFound": {
+      "title": "Page Not Found | Hachalu Secondary School",
+      "description": "The page you are looking for could not be found."
+    }
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "explore": "Explore",
+    "academics": "Academics",
+    "contactUs": "Contact Us",
+    "rights": "All rights reserved.",
+    "tagline": "Designed for education and community.",
+    "privacyPolicy": "Privacy Policy",
+    "admissionInfo": "Admission Information",
+    "academicCalendar": "Academic Calendar",
+    "learningResources": "Learning Resources",
+    "officeHours": "Office hours to be confirmed",
+    "socialNote": "Official social links will be added.",
+    "welcome": "Welcome to Hachalu Secondary School. Our website connects students, parents, teachers and the wider school community."
+  },
+  "home": {
+    "heroEyebrow": "Welcome to Our School",
+    "heroTitleLine1": "Building Knowledge,",
+    "heroTitleLine2": "Inspiring Futures.",
+    "heroDescription": "Welcome to Hachalu Secondary School. We are committed to supporting students through education, personal development, discipline and positive values.",
+    "heroPrimary": "Discover Our School",
+    "heroSecondary": "Explore Academics",
+    "heroGrades": "Grades 9–12",
+    "aboutEyebrow": "About Hachalu",
+    "aboutTitle": "Education That Creates Opportunities",
+    "aboutP1": "Hachalu Secondary School is located in Buusaa, Ethiopia. The school serves students in Grades 9–12 and supports their academic, social and personal development.",
+    "aboutP2": "We believe that education helps young people build the knowledge, skills and values needed to contribute positively to their communities and society.",
+    "aboutLink": "Read More About Us",
+    "aboutCardTitle": "Learning Together",
+    "aboutCardSubtitle": "Knowledge, Character and Progress",
+    "highlightsEyebrow": "Why Education Matters",
+    "highlightsTitle": "Our Educational Commitment",
+    "highlightsDescription": "We aim to create a learning environment that supports academic achievement and personal growth.",
+    "highlights": [
+      {
+        "title": "Quality Education",
+        "description": "Supporting students to develop knowledge, practical skills and independent thinking."
+      },
+      {
+        "title": "Student Development",
+        "description": "Encouraging confidence, discipline, teamwork and positive personal development."
+      },
+      {
+        "title": "Academic Growth",
+        "description": "Promoting commitment to learning, achievement and continuous improvement."
+      },
+      {
+        "title": "Community Partnership",
+        "description": "Building cooperation among students, teachers, parents and the community."
+      }
+    ],
+    "gradesEyebrow": "Learning Programs",
+    "gradesTitle": "Our Academic Levels",
+    "gradesDescription": "Hachalu Secondary School serves students across four secondary school grade levels.",
+    "grades": [
+      {
+        "grade": "Grade 9",
+        "description": "Building strong foundations for secondary education."
+      },
+      {
+        "grade": "Grade 10",
+        "description": "Developing knowledge and preparing for the next academic stage."
+      },
+      {
+        "grade": "Grade 11",
+        "description": "Strengthening subject knowledge and academic skills."
+      },
+      {
+        "grade": "Grade 12",
+        "description": "Preparing for national examinations and future opportunities."
+      }
+    ],
+    "admissionsEyebrow": "Join Our School",
+    "admissionsTitle": "Admissions and Enrollment",
+    "admissionsDescription": "We welcome students who are seeking secondary education. Families are encouraged to contact the school office for current admission requirements, registration dates and enrollment guidance.",
+    "admissionsButton": "Contact the School",
+    "admissionsCardTitle": "Admission Information",
+    "admissionsSteps": [
+      "Contact the school office.",
+      "Ask about the current admission requirements.",
+      "Prepare the required student documents.",
+      "Complete the official registration process."
+    ],
+    "admissionsNote": "Exact admission dates and requirements should be confirmed by the school administration.",
+    "newsEyebrow": "Stay Informed",
+    "newsTitle": "News and Events",
+    "newsDescription": "A preview of demonstration updates from the school newsroom. Official announcements will replace this sample content.",
+    "newsViewAll": "View All News & Events",
+    "galleryEyebrow": "School Life",
+    "galleryTitle": "Photo Gallery",
+    "galleryDescription": "A place to share school activities, learning experiences and memorable moments.",
+    "galleryViewAll": "View Full Gallery",
+    "communityTitle": "Together, We Create Opportunities",
+    "communityDescription": "Students, teachers, parents and the community all contribute to a supportive educational environment. Together, we can help students prepare for a brighter future.",
+    "communityButton": "Learn About Our School",
+    "contactEyebrow": "Get in Touch",
+    "contactTitle": "Contact Hachalu Secondary School",
+    "contactDescription": "For school information, admission questions and other inquiries, please contact the school office.",
+    "contactLocationLabel": "School Location",
+    "contactPhoneLabel": "Phone Number",
+    "contactVisit": "Visit the Contact Page for More Information"
+  },
+  "about": {
+    "heroEyebrow": "Discover Our School",
+    "heroTitle": "About Hachalu Secondary School",
+    "heroDescription": "Learn about our school, educational purpose, values and commitment to creating opportunities for students.",
+    "breadcrumb": "About Us",
+    "overviewEyebrow": "Who We Are",
+    "overviewTitle": "Building Knowledge, Inspiring Futures",
+    "overviewP1": "Hachalu Secondary School is an educational institution located in Buusaa, Ethiopia. The school serves secondary school students and supports their academic, social and personal development.",
+    "overviewP2": "Our educational focus is to provide a supportive learning environment where students can develop knowledge, practical skills, confidence and positive values. We believe education plays an important role in preparing young people to contribute positively to their communities and society.",
+    "overviewGrades": "Grades 9–12",
+    "overviewGradesSub": "Secondary School Education",
+    "historyEyebrow": "Our Background",
+    "historyTitle": "School History",
+    "historyDescription": "Understanding the school's background and its contribution to education.",
+    "historyCardTitle": "The Journey of Our School",
+    "historyP1": "Hachalu Secondary School is located in Buusaa, Ethiopia. The school serves the educational needs of its surrounding community by providing secondary education for young people.",
+    "historyP2": "Over time, the school aims to strengthen its teaching and learning environment, encourage student participation and work together with parents and the community to support educational development.",
+    "historyPendingTitle": "School history information to be completed",
+    "historyPendingBody": "Add the official establishment year, founding story, important historical events, former school names and major developments here after confirmation from the school.",
+    "visionMissionEyebrow": "Our Direction",
+    "visionMissionTitle": "Vision and Mission",
+    "visionMissionDescription": "The principles that guide our educational work and future direction.",
+    "visionTitle": "Our Vision",
+    "visionText": "The official vision statement of Hachalu Secondary School has not yet been provided. This section will be updated after confirmation by the school leadership.",
+    "missionTitle": "Our Mission",
+    "missionText": "The official mission statement of Hachalu Secondary School has not yet been provided. This section will be updated after confirmation by the school leadership.",
+    "draftNote": "Official text pending confirmation.",
+    "objectivesEyebrow": "Our Purpose",
+    "objectivesTitle": "School Objectives",
+    "objectivesDescription": "Proposed objectives focusing on academic development, personal growth and community participation.",
+    "objectives": [
+      "Provide quality education for students in Grades 9–12.",
+      "Develop students’ knowledge, skills, creativity and critical thinking.",
+      "Promote discipline, responsibility and respect among students.",
+      "Encourage science, technology, innovation and practical learning.",
+      "Prepare students for higher education and future careers.",
+      "Build strong cooperation between teachers, students, parents and the community."
+    ],
+    "valuesEyebrow": "What We Believe",
+    "valuesTitle": "Our Core Values",
+    "valuesDescription": "The values that help create a positive, respectful and productive school community.",
+    "values": [
+      {
+        "title": "Integrity",
+        "description": "Promoting honesty, transparency, responsibility and good character in the school community."
+      },
+      {
+        "title": "Excellence",
+        "description": "Encouraging students and teachers to work towards high academic and personal standards."
+      },
+      {
+        "title": "Respect",
+        "description": "Respecting diversity, individual differences, teachers, students and the wider community."
+      },
+      {
+        "title": "Teamwork",
+        "description": "Working together to create a supportive and successful learning environment."
+      },
+      {
+        "title": "Responsibility",
+        "description": "Taking responsibility for learning, school activities and personal decisions."
+      },
+      {
+        "title": "Innovation",
+        "description": "Supporting creativity, problem-solving and new ideas in education."
+      }
+    ],
+    "leadershipEyebrow": "Our People",
+    "leadershipTitle": "School Leadership and Administration",
+    "leadershipDescription": "School leadership and staff work together to support teaching, learning and effective school administration.",
+    "leadershipRoles": [
+      "School Principal",
+      "Vice Principal",
+      "Academic Affairs Coordinator",
+      "Student Affairs Coordinator",
+      "Department Heads",
+      "Teaching and Administrative Staff"
+    ],
+    "leadershipPending": "Name and profile to be added",
+    "rulesEyebrow": "School Community",
+    "rulesTitle": "Rules and Regulations",
+    "rulesDescription": "These are suggested general school expectations. The official school regulations should replace or confirm them.",
+    "rulesCardTitle": "Student Responsibilities",
+    "rulesCardSub": "Expected behavior and responsibilities",
+    "rules": [
+      "Students should arrive at school on time and attend classes regularly.",
+      "Students should respect teachers, school staff and fellow students.",
+      "Students should follow the school dress code and uniform policy.",
+      "Students should keep classrooms and the school compound clean.",
+      "Students should complete assignments and participate in learning activities.",
+      "Bullying, harassment, violence and discrimination are not acceptable.",
+      "School property and learning materials should be handled responsibly.",
+      "Students should follow examination rules and academic integrity standards."
+    ],
+    "rulesNote": "Note: These rules are a draft. The school should review them and publish its approved student handbook and disciplinary policies.",
+    "facilitiesEyebrow": "Learning Environment",
+    "facilitiesTitle": "School Facilities",
+    "facilitiesDescription": "Facilities and learning resources that may support students' educational experience. Confirm which facilities are available at the school.",
+    "facilities": [
+      {
+        "title": "Classrooms",
+        "description": "Learning spaces designed to support classroom teaching and student participation."
+      },
+      {
+        "title": "Library",
+        "description": "A learning resource area that can support reading, research and independent study."
+      },
+      {
+        "title": "Science Laboratories",
+        "description": "Practical learning facilities for science subjects and experiments."
+      },
+      {
+        "title": "ICT Facilities",
+        "description": "Technology resources that support digital literacy and computer education."
+      },
+      {
+        "title": "School Compound",
+        "description": "The school environment and outdoor spaces used for learning and school activities."
+      },
+      {
+        "title": "Learning Resources",
+        "description": "Educational materials and resources that support teaching and student learning."
+      }
+    ],
+    "facilitiesPending": "Details to be confirmed",
+    "achievementsEyebrow": "Celebrating Progress",
+    "achievementsTitle": "Achievements and Activities",
+    "achievementsDescription": "Recognizing student effort, school participation and progress in different areas of education.",
+    "achievements": [
+      {
+        "title": "Academic Achievement",
+        "description": "Recognizing students who demonstrate strong academic performance and commitment to learning."
+      },
+      {
+        "title": "Student Development",
+        "description": "Encouraging participation, leadership, discipline and personal development."
+      },
+      {
+        "title": "Sports and Activities",
+        "description": "Promoting teamwork, participation and healthy competition through extracurricular activities."
+      }
+    ],
+    "achievementsPendingTitle": "Official achievements to be added",
+    "achievementsPendingBody": "Verified examination results, awards, competition achievements, student projects and school milestones will be added here after confirmation. Unverified results or awards are not published.",
+    "communityTitle": "Together, We Build a Better Future",
+    "communityDescription": "Students, teachers, parents and the community all have an important role in creating a strong educational environment. Let us work together to support learning and student success.",
+    "communityButton": "Contact Our School"
+  },
+  "academics": {
+    "heroEyebrow": "Academics",
+    "heroTitle": "Learning That Builds",
+    "heroAccent": "Confident Futures",
+    "heroDescription": "Hachalu Secondary School supports students in Grades 9–12 through a broad secondary curriculum, purposeful teaching, and steady academic guidance.",
+    "breadcrumb": "Academics",
+    "admissionsButton": "Admissions Information",
+    "resourcesButton": "Learning Resources",
+    "introEyebrow": "Our Academic Programme",
+    "introTitle": "A secondary education built around growth",
+    "introP1": "The academic programme at Hachalu Secondary School is designed to help students build knowledge step by step, from the foundations of Grade 9 through examination preparation in Grade 12.",
+    "introP2": "Teaching combines subject knowledge with practice, discussion and feedback. Students are encouraged to ask questions, work with others and take responsibility for their own learning.",
+    "calendarButton": "View Academic Calendar",
+    "contactButton": "Contact the School",
+    "fourGradesTitle": "Four Grade Levels",
+    "fourGradesDescription": "Each year of secondary school has its own focus, from building foundations to preparing for life after Grade 12.",
+    "gradesEyebrow": "Grade Levels",
+    "gradesTitle": "Secondary School at Every Stage",
+    "gradesDescription": "An overview of what students focus on as they progress through Grades 9 to 12.",
+    "grades": {
+      "grade-9": {
+        "grade": "Grade 9",
+        "subtitle": "Foundations and transition",
+        "description": "The first year of secondary school focuses on building strong foundations across core subjects, developing study habits, and helping students settle confidently into school life.",
+        "focus": ["Core subject foundations", "Independent study habits", "Confidence and belonging"]
+      },
+      "grade-10": {
+        "grade": "Grade 10",
+        "subtitle": "Consolidation and direction",
+        "description": "Students strengthen subject knowledge, practise applying ideas in new contexts, and begin to recognise the areas where they would like to focus more deeply.",
+        "focus": ["Knowledge consolidation", "Practical application", "Goal setting"]
+      },
+      "grade-11": {
+        "grade": "Grade 11",
+        "subtitle": "Depth and responsibility",
+        "description": "Learning becomes more specialised and independent. Students are encouraged to think critically, manage extended work, and take greater responsibility for their progress.",
+        "focus": ["Subject depth", "Critical thinking", "Independent work"]
+      },
+      "grade-12": {
+        "grade": "Grade 12",
+        "subtitle": "Preparation and next steps",
+        "description": "The final year brings together subject mastery, structured revision, examination preparation, and planning for life after secondary school.",
+        "focus": ["Structured revision", "Examination practice", "Future pathways"]
+      }
+    },
+    "demoNoticeTitle": "Grade and subject details",
+    "demoNoticeBody": "Class sections, subject offerings and timetables are subject to confirmation by the school administration for the current academic year.",
+    "subjectsEyebrow": "Areas of Learning",
+    "subjectsTitle": "Subject Areas",
+    "subjectsDescription": "A broad secondary curriculum supports language, numeracy, science, social understanding, technology and creativity.",
+    "subjects": {
+      "languages": {
+        "title": "Languages",
+        "description": "Reading, writing, speaking and listening skills that support communication and learning across the curriculum."
+      },
+      "mathematics": {
+        "title": "Mathematics",
+        "description": "Numeracy, problem solving and logical reasoning developed through structured practice and application."
+      },
+      "sciences": {
+        "title": "Natural Sciences",
+        "description": "Scientific understanding, investigation and evidence-based thinking through practical and theoretical work."
+      },
+      "social": {
+        "title": "Social Sciences",
+        "description": "An understanding of people, places, societies and the world, with opportunities for discussion and inquiry."
+      },
+      "technology": {
+        "title": "Information Technology",
+        "description": "Digital skills, responsible technology use and practical problem solving with computing tools."
+      },
+      "arts": {
+        "title": "Arts & Physical Education",
+        "description": "Creative expression, teamwork, movement and well-being through visual, performing and physical activities."
+      }
+    },
+    "approachEyebrow": "Teaching and Learning",
+    "approachTitle": "How Students Learn Here",
+    "approachDescription": "A practical, supportive approach that keeps students actively involved in their education.",
+    "approach": {
+      "purposeful": {
+        "title": "Purposeful teaching",
+        "description": "Lessons are organised around clear learning goals, so students understand what they are learning and why it matters."
+      },
+      "participation": {
+        "title": "Active participation",
+        "description": "Discussion, collaboration and practical tasks give students regular opportunities to take part in their own learning."
+      },
+      "practical": {
+        "title": "Practical connection",
+        "description": "Where possible, ideas are connected to real situations so that knowledge becomes useful and memorable."
+      },
+      "feedback": {
+        "title": "Supportive feedback",
+        "description": "Regular feedback helps students recognise progress, address gaps and take the next step with confidence."
+      }
+    },
+    "assessmentEyebrow": "Assessment",
+    "assessmentTitle": "Understanding Student Progress",
+    "assessmentDescription": "Assessment combines everyday classroom evidence with scheduled examinations.",
+    "assessment": {
+      "continuous": {
+        "title": "Continuous assessment",
+        "description": "Ongoing classroom evidence helps teachers understand progress throughout the year.",
+        "items": [
+          "Class participation and written work",
+          "Projects, presentations and practical tasks",
+          "Short assessments and teacher observation"
+        ]
+      },
+      "examinations": {
+        "title": "Scheduled examinations",
+        "description": "Formal assessment points provide an opportunity to review learning across a longer period.",
+        "items": [
+          "Planned classroom and school examinations",
+          "Revision and examination practice",
+          "Grade 12 national examination preparation, where applicable"
+        ]
+      }
+    },
+    "notes": [
+      "The subject list, teaching arrangements and assessment policy are subject to confirmation by the school administration.",
+      "Academic calendar dates shown on this website are demonstration data and are not official school dates.",
+      "Families should contact the school office for the current official academic programme."
+    ],
+    "calendarEyebrow": "Academic Calendar",
+    "calendarTitle": "Upcoming Demo Events",
+    "calendarDescription": "The school calendar is not yet published. These sample events show how the academic calendar will appear.",
+    "calendarPreviewText": "View the full month-by-month calendar with sample events.",
+    "openCalendar": "Open Calendar",
+    "resourcesTitle": "Learning Resources",
+    "resourcesDescription": "Study guides, reading lists and academic materials will be published in the Resources area once they are approved by the school.",
+    "browseResources": "Browse Resources",
+    "faqEyebrow": "Academic Questions",
+    "faqTitle": "Frequently Asked Questions",
+    "faqDescription": "General answers about subjects, assessment and academic life.",
+    "moreQuestions": "More questions?",
+    "fullFaqLink": "Visit the full FAQ",
+    "ctaTitle": "Ready to Join Our School?",
+    "ctaDescription": "Review the admission process and contact the school office for current requirements and official information.",
+    "ctaPrimary": "View Admissions",
+    "ctaSecondary": "Contact the School"
+  },
+  "admissions": {
+    "heroEyebrow": "Admissions",
+    "heroTitle": "Begin Your Journey",
+    "heroAccent": "With Hachalu",
+    "heroDescription": "General guidance for families interested in secondary education at Hachalu Secondary School in Buusaa, Ethiopia.",
+    "breadcrumb": "Admissions",
+    "contactButton": "Contact the School",
+    "academicsButton": "Explore Academics",
+    "introEyebrow": "Join Our School",
+    "introTitle": "Admissions and Enrollment",
+    "introP1": "Hachalu Secondary School welcomes families seeking secondary education for students in Grades 9–12. This page explains the general admission process so that families know what to expect.",
+    "introP2": "Official admission dates, fees and document requirements have not been published on this website. Families should always confirm current information directly with the school office before preparing an application.",
+    "askButton": "Ask About Admissions",
+    "documentsButton": "Documents and Forms",
+    "beforeTitle": "Before You Begin",
+    "beforeItems": [
+      "Contact the school office to confirm the current intake.",
+      "Ask for the official document checklist.",
+      "Wait for confirmed dates and fees before making arrangements."
+    ],
+    "eligibilityEyebrow": "Who Can Apply",
+    "eligibilityTitle": "Eligibility Guidance",
+    "eligibilityDescription": "General guidance for prospective students and families. The school confirms final eligibility for each application.",
+    "eligibility": {
+      "entry": {
+        "title": "Secondary school entry",
+        "description": "Students joining Grade 9 are normally expected to have completed the previous level of schooling. The official entry requirement will be confirmed by the school."
+      },
+      "transfer": {
+        "title": "Transfer students",
+        "description": "Students transferring from another secondary school may be asked for records from their previous school. Placement depends on available space and school policy."
+      },
+      "age": {
+        "title": "Age and identification",
+        "description": "Age and identification requirements are confirmed during registration. Families should ask the school office which documents are accepted."
+      },
+      "readiness": {
+        "title": "Readiness for learning",
+        "description": "Students should be ready to take part in school life, follow the school code of conduct, and engage with the academic programme."
+      }
+    },
+    "documentsEyebrow": "Prepare Ahead",
+    "documentsTitle": "Possible Required Documents",
+    "documentsDescription": "A general checklist of documents commonly requested during school registration.",
+    "checklistTitle": "Document checklist",
+    "documents": {
+      "form": {
+        "name": "Completed application form",
+        "note": "The official form will be provided when admissions are open."
+      },
+      "records": {
+        "name": "Previous school records",
+        "note": "Report cards or transfer documentation, as requested by the school."
+      },
+      "identification": {
+        "name": "Student identification documents",
+        "note": "The accepted forms of identification will be confirmed by the school office."
+      },
+      "photos": {
+        "name": "Recent photographs",
+        "note": "Number and format to be confirmed during registration."
+      },
+      "additional": {
+        "name": "Any additional documents",
+        "note": "The school office will provide the final checklist."
+      }
+    },
+    "checklistPendingTitle": "Official checklist pending",
+    "checklistPendingBody": "This list is general guidance only. The school office provides the final document checklist and confirms which originals and copies are required.",
+    "deadlinesTitle": "No published deadlines",
+    "deadlinesBody": "Admission dates and deadlines are not stated on this website because they have not been confirmed.",
+    "viewResources": "View Resources",
+    "stepsEyebrow": "How to Apply",
+    "stepsTitle": "The Admission Process",
+    "stepsDescription": "A general step-by-step guide. The school office confirms the official process for each intake.",
+    "steps": {
+      "contact": {
+        "title": "Contact the school office",
+        "description": "Ask about the current intake, available places, eligibility, and the official document checklist."
+      },
+      "prepare": {
+        "title": "Prepare the required documents",
+        "description": "Collect the documents confirmed by the school. Bring originals and copies if requested."
+      },
+      "submit": {
+        "title": "Submit the application",
+        "description": "Complete the official form and submit it through the process explained by the school office."
+      },
+      "review": {
+        "title": "Review and placement",
+        "description": "The school reviews applications and confirms placement according to its official policy and capacity."
+      },
+      "register": {
+        "title": "Complete registration",
+        "description": "Once accepted, complete registration, confirm the start date, and receive joining information."
+      }
+    },
+    "guidelinesEyebrow": "Registration Guidance",
+    "guidelinesTitle": "Helpful Registration Guidelines",
+    "guidelinesDescription": "Practical advice to help families prepare for a smooth registration experience.",
+    "guidelines": {
+      "official": {
+        "title": "Use official information",
+        "description": "Confirm dates, fees, forms, and requirements directly with the school office before making arrangements."
+      },
+      "copies": {
+        "title": "Keep copies",
+        "description": "Keep copies of submitted documents and any registration records provided by the school."
+      },
+      "name": {
+        "title": "Use the official name",
+        "description": "Ensure the student name and details match the identification documents used during registration."
+      },
+      "support": {
+        "title": "Ask for support",
+        "description": "If a requirement is unclear or a document is missing, contact the school office before the registration deadline."
+      }
+    },
+    "importantTitle": "Important admission information",
+    "notes": [
+      "Admission dates and deadlines have not been published on this website.",
+      "Tuition and registration fees are not stated here because official amounts are not yet confirmed.",
+      "This page is a structured guide only. The school administration provides the final requirements and decisions."
+    ],
+    "faqEyebrow": "Admission Questions",
+    "faqTitle": "Frequently Asked Questions",
+    "faqDescription": "Common questions from families about applying to Hachalu Secondary School.",
+    "moreAnswers": "Looking for more answers?",
+    "fullFaqLink": "Read the full FAQ",
+    "supportTitle": "Need Admission Support?",
+    "supportDescription": "Contact the school office for official admission information, current requirements and available places."
+  },
+  "news": {
+    "heroEyebrow": "News & Events",
+    "heroTitle": "Stories From",
+    "heroAccent": "Our School Community",
+    "heroDescription": "Announcements, school activities and updates from Hachalu Secondary School. The articles below are clearly labelled demonstration content.",
+    "breadcrumb": "News & Events",
+    "calendarButton": "School Calendar",
+    "galleryButton": "View Gallery",
+    "demoTitle": "Demonstration newsroom",
+    "demoBody": "Every article on this page is sample content for layout preview. It does not report confirmed school announcements. Official news will replace it once supplied by the school.",
+    "featuredEyebrow": "Featured Story",
+    "featuredTitle": "Latest Update",
+    "newsroomEyebrow": "Newsroom",
+    "newsroomTitle": "News and Updates",
+    "newsroomDescription": "Search demonstration articles or filter by category.",
+    "searchLabel": "Search news",
+    "searchPlaceholder": "Search articles...",
+    "clearSearch": "Clear search",
+    "showing": "Showing {{visible}} of {{total}} demonstration articles.",
+    "emptyTitle": "No articles match your search",
+    "emptyDescription": "Try a different keyword or choose another category to see more demonstration articles.",
+    "resetFilters": "Reset filters",
+    "eventsEyebrow": "Upcoming",
+    "eventsTitle": "School Events",
+    "eventsDescription": "Sample calendar events showing how upcoming school activities will be presented.",
+    "openCalendar": "Open Full Calendar",
+    "announcementsEyebrow": "Announcements",
+    "announcementsTitle": "Recent Announcements",
+    "announcementsDescription": "A quick list of demonstration announcement posts.",
+    "contactOffice": "Contact the School Office",
+    "ctaTitle": "Stay Connected With Our School",
+    "ctaDescription": "Browse the school gallery and calendar to see more of school life, or contact the office for official information.",
+    "ctaPrimary": "Visit the Gallery",
+    "ctaSecondary": "Contact Us",
+    "categories": {
+      "all": "All",
+      "school-news": "School News",
+      "announcements": "Announcements",
+      "events": "Events",
+      "academic-life": "Academic Life"
+    },
+    "articles": {
+      "academic-year-preparation": {
+        "title": "Preparing for a Strong Academic Year",
+        "excerpt": "A demonstration update about how students and families can prepare for the school term.",
+        "content": [
+          "This is demonstration content created to preview the news layout. It is not an official school announcement.",
+          "Preparation for a new academic term usually includes organising learning materials, reviewing expectations, and making sure families know how to contact the school office.",
+          "Official dates, instructions, and requirements will replace this sample text once they are confirmed by the school administration."
+        ]
+      },
+      "grade-12-study-skills": {
+        "title": "Grade 12 Study Skills Workshop",
+        "excerpt": "A demonstration article describing a workshop on revision planning and examination practice.",
+        "content": [
+          "This article is sample content for website preview and does not report a confirmed school event.",
+          "Study skills workshops typically cover time management, active revision, note organisation, and strategies for approaching examinations calmly.",
+          "Details of any real workshop, including dates and participation arrangements, should be confirmed with the school office."
+        ]
+      },
+      "science-innovation-exhibition": {
+        "title": "Science and Innovation Exhibition",
+        "excerpt": "A demonstration preview of a student exhibition celebrating practical science and creativity.",
+        "content": [
+          "This is demonstration news content. The event described here is not yet confirmed as an official school event.",
+          "Student exhibitions can give learners an opportunity to present experiments, designs, and research in a supportive setting.",
+          "When verified information is available, this article can be replaced with the official event details, photographs, and schedule."
+        ]
+      },
+      "library-reading-week": {
+        "title": "Library Reading Week",
+        "excerpt": "A demonstration story about reading habits, library use, and independent learning.",
+        "content": [
+          "This is sample content created for the website preview and is not an official announcement.",
+          "Reading weeks can encourage students to explore new books, share recommendations, and build regular reading habits.",
+          "Official library programmes and schedules will be published after confirmation by the school."
+        ]
+      },
+      "parent-teacher-consultation": {
+        "title": "Parent–Teacher Consultation Information",
+        "excerpt": "A demonstration guide to how parent–teacher conversations can support student progress.",
+        "content": [
+          "This is demonstration content for layout preview. It is not an official notice about a scheduled consultation.",
+          "Parent–teacher conversations can help families and teachers share observations, celebrate progress, and agree on practical next steps.",
+          "Confirmed dates, times, and arrangements will be shared through official school channels when available."
+        ]
+      },
+      "sports-day-highlights": {
+        "title": "Sports Day Highlights",
+        "excerpt": "A demonstration article celebrating teamwork, participation, and physical activity.",
+        "content": [
+          "This sample article is for design preview only and does not describe a confirmed school event.",
+          "Sports days can bring the school community together through team activities, friendly competition, and shared school spirit.",
+          "Official event reports and photographs will replace this demonstration content when supplied by the school."
+        ]
+      }
+    }
+  },
+  "newsDetail": {
+    "notFoundTitle": "Article Not Found",
+    "notFoundDescription": "The news article you are looking for is not available. It may have been moved or replaced.",
+    "notFoundBreadcrumb": "Article Not Found",
+    "backToNews": "Back to News",
+    "returnHome": "Return Home",
+    "demoTitle": "Demonstration article",
+    "demoBody": "This reading view shows sample content. It is not an official school announcement.",
+    "schoolOffice": "School Office",
+    "minutesRead": "3 min read",
+    "officialNoteTitle": "A note on official information:",
+    "officialNoteBody": "Always confirm school announcements, dates and requirements through the school office or official school channels.",
+    "allArticles": "All Articles",
+    "contactSchool": "Contact the School",
+    "detailsTitle": "Article details",
+    "category": "Category",
+    "published": "Published",
+    "contentType": "Content type",
+    "demonstration": "Demonstration",
+    "moreTitle": "More from the newsroom",
+    "moreDescription": "Browse more demonstration articles or read the school FAQ.",
+    "readFaq": "Read the FAQ",
+    "relatedEyebrow": "Keep Reading",
+    "relatedTitle": "Related Articles",
+    "relatedDescription": "More demonstration stories from the school newsroom.",
+    "ctaTitle": "Explore More of Our School",
+    "ctaDescription": "Discover our academic programme, admissions guidance and photo gallery.",
+    "ctaPrimary": "Explore Academics",
+    "ctaSecondary": "View Gallery",
+    "breadcrumbPrefix": "News"
+  },
+  "gallery": {
+    "heroEyebrow": "School Gallery",
+    "heroTitle": "Moments of",
+    "heroAccent": "School Life",
+    "heroDescription": "A visual preview of school activities, classroom learning, sports, culture, events and the school environment. All images are temporary demonstration artwork.",
+    "breadcrumb": "Gallery",
+    "studentLifeButton": "Explore Student Life",
+    "newsButton": "News & Events",
+    "demoTitle": "Temporary demonstration artwork",
+    "demoBody": "No official school photographs are available yet.",
+    "collectionEyebrow": "Photo Collection",
+    "collectionTitle": "Browse the Gallery",
+    "collectionDescription": "Filter the collection by category, then select an image to open the preview.",
+    "countLabel": "Images shown: {{count}}",
+    "emptyTitle": "No images in this category",
+    "emptyDescription": "Choose another category to continue browsing the demonstration gallery.",
+    "showAll": "Show all images",
+    "imageCounter": "Image {{current}} of {{total}}",
+    "closePreview": "Close image preview",
+    "previousImage": "Previous image",
+    "nextImage": "Next image",
+    "openPreview": "Open image preview: {{caption}}",
+    "lightboxNote": "Demonstration artwork — replace with an official school photograph.",
+    "note": "Temporary demonstration artwork — replace with official school photographs.",
+    "officialTitle": "Official School Photographs",
+    "officialDescription": "These reserved slots will display official Hachalu Secondary School photographs when supplied by the school. Placeholder graphics are shown for now.",
+    "officialStatus": "Official photograph pending",
+    "ctaTitle": "Discover Life Beyond the Classroom",
+    "ctaDescription": "Learn about student activities, sports, clubs and cultural life at Hachalu Secondary School.",
+    "ctaPrimary": "Student Life",
+    "ctaSecondary": "Contact the School",
+    "categories": {
+      "all": "All",
+      "school-activities": "School Activities",
+      "classroom": "Classroom Activities",
+      "sports": "Sports",
+      "cultural": "Cultural Activities",
+      "events": "Educational Events",
+      "environment": "School Environment"
+    },
+    "items": {
+      "school-activities-1": {
+        "alt": "Demonstration illustration of students joining a school activity.",
+        "caption": "Students taking part in a school activity"
+      },
+      "classroom-1": {
+        "alt": "Demonstration illustration of a classroom learning scene.",
+        "caption": "Learning together in the classroom"
+      },
+      "sports-1": {
+        "alt": "Demonstration illustration of a school sports activity.",
+        "caption": "Team spirit on the school field"
+      },
+      "cultural-1": {
+        "alt": "Demonstration illustration of a cultural activity at school.",
+        "caption": "Celebrating culture and community"
+      },
+      "events-1": {
+        "alt": "Demonstration illustration of an educational event.",
+        "caption": "Sharing ideas at a school event"
+      },
+      "environment-1": {
+        "alt": "Demonstration illustration of a school environment.",
+        "caption": "A welcoming school environment"
+      },
+      "school-activities-2": {
+        "alt": "Demonstration illustration of students working on a group activity.",
+        "caption": "Working together on a group activity"
+      },
+      "classroom-2": {
+        "alt": "Demonstration illustration of a classroom discussion.",
+        "caption": "Discussion and discovery in class"
+      },
+      "sports-2": {
+        "alt": "Demonstration illustration of students playing a sport.",
+        "caption": "Building confidence through sport"
+      },
+      "cultural-2": {
+        "alt": "Demonstration illustration of music and cultural performance.",
+        "caption": "Music, language and shared traditions"
+      },
+      "events-2": {
+        "alt": "Demonstration illustration of a school presentation.",
+        "caption": "Presenting work to the school community"
+      },
+      "environment-2": {
+        "alt": "Demonstration illustration of the school grounds.",
+        "caption": "Spaces for learning and gathering"
+      }
+    }
+  },
+  "contact": {
+    "heroEyebrow": "Contact Us",
+    "heroTitle": "Get in Touch With",
+    "heroAccent": "Our School",
+    "heroDescription": "For school information, admission questions and other inquiries, please contact the school office.",
+    "breadcrumb": "Contact",
+    "admissionsButton": "Admissions Information",
+    "faqButton": "Read the FAQ",
+    "officeEyebrow": "School Office",
+    "officeTitle": "Contact Information",
+    "officeDescription": "Official phone, email, office hours and social media links will be published as soon as they are confirmed.",
+    "pendingTitle": "Official details pending",
+    "pendingBody": "The phone number, email address and office hours shown below are placeholders. They are not yet official school contact details.",
+    "details": {
+      "location": {
+        "title": "School Location",
+        "note": "The school is located in Buusaa, Ethiopia."
+      },
+      "phone": {
+        "title": "Phone Number",
+        "note": "An official school phone number will be added here."
+      },
+      "email": {
+        "title": "Email Address",
+        "note": "An official school email address will be added here."
+      },
+      "hours": {
+        "title": "Office Hours",
+        "note": "Opening times for the school office are not yet confirmed."
+      }
+    },
+    "locationCardTitle": "School location",
+    "mapNote": "A verified map will be added when official location details are available. No map is embedded yet.",
+    "socialTitle": "Social media",
+    "socialNote": "Official accounts have not been confirmed. These are placeholders only.",
+    "specificTitle": "Looking for a specific answer?",
+    "specificBody": "The FAQ page covers common questions about academics, admissions, school life, and what this website can currently do.",
+    "visitFaq": "Visit FAQ",
+    "resourcesButton": "Resources",
+    "ctaTitle": "We Are Here to Help",
+    "ctaDescription": "Explore admissions guidance and learning resources, or return to the homepage to learn more about the school.",
+    "ctaPrimary": "Admissions Guidance",
+    "ctaSecondary": "Back to Home"
+  },
+  "contactForm": {
+    "title": "Send a message",
+    "description": "Complete the fields below to preview the contact form.",
+    "demoTitle": "Demonstration form",
+    "demoBody": "Messages are not sent to a server or stored. Backend integration is pending.",
+    "fullName": "Full name",
+    "fullNamePlaceholder": "Your full name",
+    "email": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "subject": "Subject",
+    "subjectPlaceholder": "What is your message about?",
+    "message": "Message",
+    "messagePlaceholder": "Write your message here",
+    "submit": "Submit message",
+    "footnote": "No data is transmitted or stored by this demonstration form.",
+    "errors": {
+      "fullName": "Please enter your full name.",
+      "emailRequired": "Please enter your email address.",
+      "emailInvalid": "Enter a valid email address.",
+      "subject": "Please enter a subject.",
+      "message": "Please write a message of at least 10 characters."
+    },
+    "formError": "Please correct the highlighted fields before continuing.",
+    "successTitle": "Validation passed.",
+    "successBody": "This is a frontend demonstration. Your message was not sent or stored. Once the backend is connected, this form can deliver messages to the school office."
+  },
+  "faq": {
+    "heroEyebrow": "Frequently Asked Questions",
+    "heroTitle": "Find Answers",
+    "heroAccent": "About Our School",
+    "heroDescription": "General answers about academics, admissions, school life and how this website works.",
+    "breadcrumb": "FAQ",
+    "contactButton": "Contact the School",
+    "admissionsButton": "Admissions Guidance",
+    "browseEyebrow": "Browse Questions",
+    "browseTitle": "Questions and Answers",
+    "browseDescription": "Choose a category or search for a topic. Select a question to reveal its answer.",
+    "searchLabel": "Search questions",
+    "searchPlaceholder": "Search questions or answers...",
+    "clearSearch": "Clear search",
+    "allQuestions": "All questions",
+    "shown": "Questions shown: {{count}}",
+    "emptyTitle": "No matching questions",
+    "emptyDescription": "Try a different search term or choose another category.",
+    "resetSearch": "Reset search",
+    "stillTitle": "Still have a question?",
+    "stillBody": "Ask the school office for official information about admissions, academics or school life.",
+    "contactUs": "Contact Us",
+    "ctaTitle": "Explore Our School",
+    "ctaDescription": "Learn about our academic programme, admission guidance and student life.",
+    "ctaPrimary": "Academics",
+    "ctaSecondary": "Student Life",
+    "categories": {
+      "academics": {
+        "title": "Academics",
+        "description": "Questions about subjects, grade levels, assessment and learning support.",
+        "items": [
+          {
+            "question": "Which grade levels are taught at Hachalu Secondary School?",
+            "answer": "The school serves students in Grades 9–12. Specific class sections and subject offerings should be confirmed with the school office for the current academic year."
+          },
+          {
+            "question": "Which subjects are available?",
+            "answer": "Secondary education generally includes languages, mathematics, natural sciences, social sciences, information technology, and arts or physical education. The exact subject list and elective options are subject to school confirmation."
+          },
+          {
+            "question": "How is student progress assessed?",
+            "answer": "Assessment usually combines continuous classroom work with scheduled examinations. The school administration confirms the official assessment and grading policy for each academic year."
+          },
+          {
+            "question": "How are Grade 12 students prepared for national examinations?",
+            "answer": "Grade 12 preparation focuses on consolidating subject knowledge, revision, and examination practice. Details of the official revision programme should be confirmed with the school."
+          }
+        ]
+      },
+      "admissions": {
+        "title": "Admissions",
+        "description": "General guidance for families preparing to join the school.",
+        "items": [
+          {
+            "question": "How can a family begin the admission process?",
+            "answer": "Begin by contacting the school office to confirm the current intake, requirements, and available places. The office can explain the official steps before any documents are submitted."
+          },
+          {
+            "question": "What documents are required?",
+            "answer": "The final document list has not been published on this website. Families should ask the school office for the official checklist before preparing originals and copies."
+          },
+          {
+            "question": "Is there an entrance examination?",
+            "answer": "Any placement or entrance assessment requirements will be confirmed by the school administration. This page does not announce an examination until official information is available."
+          },
+          {
+            "question": "Are admission dates and fees published?",
+            "answer": "Admission dates, fees, and payment arrangements are not yet confirmed here. Please contact the school office for current official information."
+          }
+        ]
+      },
+      "school-life": {
+        "title": "School Life",
+        "description": "Activities beyond the classroom and how the school community communicates.",
+        "items": [
+          {
+            "question": "What clubs and activities are available?",
+            "answer": "Clubs and societies can support academic, cultural, sporting, and community interests. The current list of active clubs will be published once confirmed by the school."
+          },
+          {
+            "question": "How can students take part in sports?",
+            "answer": "Sports and recreation opportunities depend on the school programme and facilities. Students and families should ask the school office for the current schedule."
+          },
+          {
+            "question": "How does the school share announcements?",
+            "answer": "This website includes a News & Events area for demonstration purposes. Official school notices should always be confirmed through the school office and official channels."
+          }
+        ]
+      },
+      "website": {
+        "title": "Website & Support",
+        "description": "What the current website can and cannot do.",
+        "items": [
+          {
+            "question": "Does the contact form send a message to the school?",
+            "answer": "No. The contact form is a frontend demonstration and does not transmit or store messages. Please use the official school office contact details once they are published."
+          },
+          {
+            "question": "Is the online login portal active?",
+            "answer": "The login page is available, but online authentication has not been connected yet. Students and staff should follow the school office guidance for account access."
+          },
+          {
+            "question": "Are the news stories official school announcements?",
+            "answer": "The stories currently shown are clearly labelled demonstration content for layout preview. Official news will replace them when verified information is supplied."
+          },
+          {
+            "question": "How can I report an issue with this website?",
+            "answer": "Please contact the school office when official contact details are available. The website itself does not yet collect support requests."
+          }
+        ]
+      }
+    }
+  },
+  "resources": {
+    "heroEyebrow": "Downloads & Resources",
+    "heroTitle": "Documents and",
+    "heroAccent": "Learning Materials",
+    "heroDescription": "A central place for admission documents, student resources, academic materials and school forms when they become available.",
+    "breadcrumb": "Downloads & Resources",
+    "requestButton": "Request a Document",
+    "admissionsButton": "Admissions Guide",
+    "demoTitle": "No files are available yet",
+    "demoBody": "Official documents and academic materials have not been supplied for this website. Download buttons are shown as unavailable placeholders and do not link to any file.",
+    "libraryEyebrow": "Resource Library",
+    "libraryTitle": "Browse Available Sections",
+    "libraryDescription": "Resources are organised into four areas for families, students and staff.",
+    "notAvailable": "Not available",
+    "fileNotPublished": "This file has not been published yet",
+    "needTitle": "Need a document now?",
+    "needBody": "Contact the school office to ask how to obtain current forms, checklists or academic materials. Official documents should always come directly from the school.",
+    "contactOffice": "Contact the Office",
+    "admissions": "Admissions",
+    "ctaTitle": "Prepare With Confidence",
+    "ctaDescription": "Read the admission guidance and academic overview while official documents are being prepared.",
+    "ctaPrimary": "Explore Academics",
+    "ctaSecondary": "Contact the School",
+    "sections": {
+      "admission-documents": {
+        "title": "Admission Documents",
+        "description": "Official admission forms and checklists will be published here when the school releases them.",
+        "items": [
+          {
+            "name": "Admission application form",
+            "note": "Official form not published yet"
+          },
+          {
+            "name": "Document checklist",
+            "note": "Checklist to be confirmed by the school"
+          }
+        ]
+      },
+      "student-resources": {
+        "title": "Student Resources",
+        "description": "Study support and reading materials will be added when approved resources are available.",
+        "items": [
+          {
+            "name": "Study skills guide",
+            "note": "Being prepared"
+          },
+          {
+            "name": "Reading and revision list",
+            "note": "Not published yet"
+          }
+        ]
+      },
+      "academic-materials": {
+        "title": "Academic Materials",
+        "description": "Subject guides and revision materials will be listed here once official files are supplied.",
+        "items": [
+          {
+            "name": "Subject revision guide",
+            "note": "Not published yet"
+          },
+          {
+            "name": "Examination preparation pack",
+            "note": "Not published yet"
+          }
+        ]
+      },
+      "school-forms": {
+        "title": "School Forms",
+        "description": "Routine school forms will be available here after the school confirms their current versions.",
+        "items": [
+          {
+            "name": "Student information form",
+            "note": "Official form not published yet"
+          },
+          {
+            "name": "Parent or guardian permission form",
+            "note": "Official form not published yet"
+          }
+        ]
+      }
+    }
+  },
+  "calendar": {
+    "heroEyebrow": "School Calendar",
+    "heroTitle": "Plan Around",
+    "heroAccent": "School Life",
+    "heroDescription": "A month-by-month view of school activities. All events shown are demonstration data and are not official school dates.",
+    "breadcrumb": "School Calendar",
+    "newsButton": "News & Events",
+    "confirmButton": "Confirm With the Office",
+    "demoTitle": "Demonstration calendar",
+    "demoBody": "These events are samples for layout preview. Official academic dates, holidays and school events have not been published yet.",
+    "monthlyEyebrow": "Monthly View",
+    "monthlyTitle": "School Calendar",
+    "monthlyDescription": "Use the arrows to move between months, or select a date to see its events.",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "today": "Today",
+    "weekdays": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+    "legendDemo": "Demo event day",
+    "legendToday": "Today",
+    "legendSelected": "Selected",
+    "selectedDate": "Selected date",
+    "thisMonth": "This month",
+    "clear": "Clear",
+    "eventsIn": "Events in {{month}}",
+    "demo": "Demo",
+    "emptyDateTitle": "No demo events on this date",
+    "emptyMonthTitle": "No demo events this month",
+    "emptyDescription": "Try another month or date. Official school calendar dates will be added when confirmed.",
+    "viewNextMonth": "View next month",
+    "footnote": "Calendar events are demonstration data. Confirm all official dates with the school office.",
+    "ctaTitle": "Want to Stay Informed?",
+    "ctaDescription": "Read demonstration news updates and explore the school gallery.",
+    "ctaPrimary": "News & Events",
+    "ctaSecondary": "Contact the School",
+    "events": {
+      "study-skills-demo": {
+        "title": "Grade 9 Study Skills Session",
+        "time": "9:00 AM",
+        "location": "Assembly Hall",
+        "description": "Demonstration event: a sample session on organisation, revision habits, and classroom confidence."
+      },
+      "parent-consultation-demo": {
+        "title": "Parent–Teacher Consultation",
+        "time": "9:00 AM",
+        "location": "School Campus",
+        "description": "Demonstration event: a sample family–teacher conversation about student progress."
+      },
+      "community-meeting-demo": {
+        "title": "School Community Meeting",
+        "time": "2:00 PM",
+        "location": "Assembly Hall",
+        "description": "Demonstration event: a sample meeting for students, staff, and families."
+      },
+      "science-exhibition-demo": {
+        "title": "Science and Innovation Exhibition",
+        "time": "10:00 AM",
+        "location": "Assembly Hall",
+        "description": "Demonstration event: a sample exhibition of student experiments and creative projects."
+      },
+      "assessment-planning-demo": {
+        "title": "Mid-Year Assessment Planning",
+        "time": "8:30 AM",
+        "location": "Staff Room",
+        "description": "Demonstration event: a sample planning session for the mid-year assessment period."
+      },
+      "sports-day-demo": {
+        "title": "Inter-Class Sports Day",
+        "time": "8:30 AM",
+        "location": "School Field",
+        "description": "Demonstration event: a sample day of team sports and recreational activities."
+      },
+      "clubs-showcase-demo": {
+        "title": "Clubs and Societies Showcase",
+        "time": "3:00 PM",
+        "location": "School Grounds",
+        "description": "Demonstration event: a sample showcase of student clubs and shared interests."
+      },
+      "culture-day-demo": {
+        "title": "Cultural Heritage Day",
+        "time": "9:00 AM",
+        "location": "School Grounds",
+        "description": "Demonstration event: a sample celebration of culture, music, language, and community."
+      },
+      "career-guidance-demo": {
+        "title": "Career Guidance Session",
+        "time": "10:00 AM",
+        "location": "Assembly Hall",
+        "description": "Demonstration event: a sample session on future pathways and study choices."
+      },
+      "reading-week-demo": {
+        "title": "Reading and Library Week",
+        "time": "All day",
+        "location": "School Library",
+        "description": "Demonstration event: a sample week celebrating reading and independent learning."
+      },
+      "parent-evening-demo": {
+        "title": "Parent Information Evening",
+        "time": "5:00 PM",
+        "location": "Assembly Hall",
+        "description": "Demonstration event: a sample evening for sharing school information with families."
+      }
+    }
+  },
+  "studentLife": {
+    "heroEyebrow": "Student Life",
+    "heroTitle": "More Than",
+    "heroAccent": "the Classroom",
+    "heroDescription": "School life includes activities, sports, clubs, culture and a supportive community that help students grow beyond lessons.",
+    "breadcrumb": "Student Life",
+    "galleryButton": "View Gallery",
+    "contactButton": "Contact the School",
+    "introEyebrow": "Beyond Lessons",
+    "introTitle": "A community where students belong",
+    "introP1": "Student life at Hachalu Secondary School is shaped by the participation of students, teachers, families and the wider community. Activities beyond the classroom can help students build confidence, discover interests and form lasting friendships.",
+    "introP2": "The sections below describe the kinds of opportunities a school community can offer. Specific clubs, schedules and facilities will be published once confirmed by the school.",
+    "browseGallery": "Browse Gallery",
+    "seeCalendar": "See School Calendar",
+    "artworkNote": "Demonstration artwork — official school photographs will replace these images.",
+    "sectionsEyebrow": "School Community",
+    "sectionsTitle": "Areas of Student Life",
+    "sectionsDescription": "Opportunities for participation, creativity, well-being and community.",
+    "demoTitle": "Draft content",
+    "demoBody": "These descriptions are general and clearly marked as draft. Confirm the current clubs, sports and activities with the school office.",
+    "sections": {
+      "activities": {
+        "title": "Student Activities",
+        "description": "School life extends beyond lessons through activities that help students discover interests, build confidence, and work with others.",
+        "highlights": [
+          "Opportunities to contribute to school projects and events",
+          "Space to develop leadership and teamwork",
+          "Activities that connect learning with the school community"
+        ]
+      },
+      "sports": {
+        "title": "Sports and Recreation",
+        "description": "Physical activity supports health, discipline, and team spirit. Sports opportunities depend on the school programme and available facilities.",
+        "highlights": [
+          "Team games and friendly competition",
+          "Fitness, movement, and healthy habits",
+          "Representing the school with pride and respect"
+        ]
+      },
+      "clubs": {
+        "title": "Clubs and Societies",
+        "description": "Clubs give students a place to share interests, learn from one another, and take part in activities led by the school community.",
+        "highlights": [
+          "Academic and subject-interest groups",
+          "Service and community-minded projects",
+          "Creative and practical skill-building"
+        ]
+      },
+      "culture": {
+        "title": "Cultural Activities",
+        "description": "Cultural life celebrates language, music, tradition, and the shared identity of the school community.",
+        "highlights": [
+          "Music, performance, and creative expression",
+          "Celebrations that bring families and students together",
+          "Respect for the cultures within the school community"
+        ]
+      },
+      "community": {
+        "title": "School Community",
+        "description": "Students, teachers, families, and the wider community all contribute to a supportive school environment.",
+        "highlights": [
+          "Cooperation between students and staff",
+          "Communication with families",
+          "A shared commitment to respect and responsibility"
+        ]
+      }
+    },
+    "moments": {
+      "sports": {
+        "alt": "Demonstration illustration of students taking part in a school sport.",
+        "label": "Sports and recreation"
+      },
+      "culture": {
+        "alt": "Demonstration illustration of a cultural performance at school.",
+        "label": "Culture and performance"
+      },
+      "environment": {
+        "alt": "Demonstration illustration of the school environment.",
+        "label": "A shared school environment"
+      }
+    },
+    "galleryTitle": "See School Life in Pictures",
+    "galleryDescription": "The gallery collects demonstration images of activities, classrooms, sports, culture and the school environment.",
+    "openGallery": "Open the Gallery",
+    "ctaTitle": "Be Part of Our School Community",
+    "ctaDescription": "Explore admissions guidance, academics and the school calendar.",
+    "ctaPrimary": "Admissions",
+    "ctaSecondary": "Academics"
+  },
+  "privacy": {
+    "heroEyebrow": "Privacy Policy",
+    "heroTitle": "Your Privacy",
+    "heroAccent": "and This Website",
+    "heroDescription": "A draft privacy policy template explaining how the current demonstration website handles information.",
+    "breadcrumb": "Privacy Policy",
+    "contactButton": "Contact the School",
+    "demoTitle": "Draft policy — requires review",
+    "demoBody": "This is a general template, not an approved legal policy. The school administration should review and replace it with official language before relying on it.",
+    "statusLabel": "Policy status:",
+    "statusValue": "Draft template",
+    "reviewedLabel": "Last reviewed:",
+    "reviewedValue": "To be confirmed",
+    "sections": [
+      {
+        "title": "1. Overview",
+        "body": [
+          "This Privacy Policy is a draft template for the Hachalu Secondary School website. It explains how this website currently handles information and what may change when additional features are added.",
+          "The policy has not yet been reviewed or approved by the school administration. The final policy should reflect the school’s official practices and any applicable requirements."
+        ]
+      },
+      {
+        "title": "2. Information handled by this website",
+        "body": [
+          "The current website is a frontend demonstration. It does not provide user accounts, online registration, message delivery, or a connected database.",
+          "The language switcher stores the selected language locally in your browser so that your preference can be remembered. This preference is not sent to the school.",
+          "The website does not intentionally set its own advertising or analytics cookies. The hosting environment may process standard technical request information as part of serving the site.",
+          "The contact form validates entries in the browser but does not transmit or store the information you type. Do not use it to send sensitive information."
+        ]
+      },
+      {
+        "title": "3. How information may be used",
+        "body": [
+          "If online forms, accounts, or communication features are added in the future, information may be used to respond to inquiries, support school administration, or provide requested services.",
+          "Any future use of personal information should be limited to legitimate school purposes, explained clearly to users, and handled according to the school’s approved policy."
+        ]
+      },
+      {
+        "title": "4. Storage and security",
+        "body": [
+          "This draft does not describe a specific storage location, retention period, or security programme because those arrangements have not been confirmed.",
+          "Before any personal information is collected online, the school should confirm how it will be stored, who can access it, how long it will be kept, and what safeguards are in place."
+        ]
+      },
+      {
+        "title": "5. Contact form",
+        "body": [
+          "The contact form is a demonstration only. It does not send messages to the school and does not save submissions. A success message on the form only confirms that the browser-side validation passed.",
+          "Official contact details and a secure method for sending messages should be published by the school before the form is connected to a backend service."
+        ]
+      },
+      {
+        "title": "6. Third-party links and services",
+        "body": [
+          "Social media links are placeholders and are not active. If official social media or third-party services are added later, those services will have their own privacy policies.",
+          "This website does not currently embed maps, analytics providers, or external media services. Any future embedding should be reviewed before publication."
+        ]
+      },
+      {
+        "title": "7. Students and families",
+        "body": [
+          "This website is intended to share general school information with students, families, and the community.",
+          "A future version that collects student information should include appropriate consent, access, and protection measures in line with the school’s official policy."
+        ]
+      },
+      {
+        "title": "8. Changes to this policy",
+        "body": [
+          "This template will be updated when the website gains new features or when the school approves an official privacy policy.",
+          "The school should review this page periodically and publish the date of the latest approved version once available."
+        ]
+      },
+      {
+        "title": "9. Contact",
+        "body": [
+          "Questions about this draft policy should be directed to the school office once official contact details are published.",
+          "The phone number, email address and office hours shown elsewhere on this website are placeholders and should be confirmed with the school."
+        ]
+      }
+    ],
+    "notesEyebrow": "Policy Notes",
+    "notesTitle": "Before This Policy Is Published",
+    "notesDescription": "The school should confirm the points below and replace this draft with approved text.",
+    "notes": [
+      "Confirm whether online forms or user accounts will be introduced.",
+      "Describe approved storage, retention and access arrangements.",
+      "Publish official contact details for privacy questions.",
+      "Review any applicable legal or education-sector requirements."
+    ],
+    "backHome": "Back to Home",
+    "contact": "Contact the School"
+  },
+  "login": {
+    "portalLabel": "SCHOOL PORTAL",
+    "welcome": "Welcome back to your learning community.",
+    "intro": "Sign in to stay connected with school notices, academic resources, and the people who make Hachalu Secondary a great place to learn.",
+    "points": [
+      "School notices and announcements",
+      "Academic resources and updates",
+      "Help from the school office"
+    ],
+    "footer": "Buusaa, Ethiopia · Learning with purpose",
+    "backHome": "Back to home",
+    "heading": "Welcome Back",
+    "subheading": "Sign in with your school account to continue.",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "remember": "Remember me",
+    "forgot": "Forgot password?",
+    "forgotTitle": "Password resets are handled by the school office",
+    "signIn": "Sign In",
+    "errors": {
+      "emailRequired": "Please enter your email address.",
+      "emailInvalid": "Enter a valid email address.",
+      "passwordRequired": "Please enter your password."
+    },
+    "notice": "Online sign-in is not available yet. Please contact the school office for account access.",
+    "footnote": "Password resets and account help are handled by the school office.",
+    "portalAria": "School portal introduction"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "The page you are looking for does not exist or may have been moved. Use the links below to continue exploring Hachalu Secondary School.",
+    "home": "Back to Home",
+    "contact": "Contact the School",
+    "school": "Hachalu Secondary School"
+  },
+  "school": {
+    "pending": "Official information will be provided.",
+    "toBeUpdated": "To be updated.",
+    "labels": {
+      "history": "School History",
+      "mission": "Mission",
+      "vision": "Vision",
+      "coreValues": "Core Values",
+      "leadership": "School Leadership",
+      "facilities": "School Facilities",
+      "contact": "Official Contact Information",
+      "admissionRequirements": "Admission Requirements",
+      "academicInformation": "Academic Information",
+      "achievements": "School Achievements"
+    }
+  },
+  "imageSlots": {
+    "title": "Official school photographs",
+    "description": "Reserved image slots for official Hachalu Secondary School photographs. Placeholder graphics are shown until real photographs are supplied by the school.",
+    "status": "Official photograph pending",
+    "slots": {
+      "school-building": {
+        "label": "School building",
+        "alt": "Placeholder graphic for an official photograph of the school building."
+      },
+      "school-compound": {
+        "label": "School compound",
+        "alt": "Placeholder graphic for an official photograph of the school compound."
+      },
+      "classrooms": {
+        "label": "Classrooms",
+        "alt": "Placeholder graphic for an official photograph of classrooms."
+      },
+      "students-learning": {
+        "label": "Students learning",
+        "alt": "Placeholder graphic for an official photograph of students learning."
+      },
+      "teachers-teaching": {
+        "label": "Teachers teaching",
+        "alt": "Placeholder graphic for an official photograph of teachers teaching."
+      },
+      "sports-activities": {
+        "label": "Sports activities",
+        "alt": "Placeholder graphic for an official photograph of sports activities."
+      },
+      "cultural-activities": {
+        "label": "Cultural activities",
+        "alt": "Placeholder graphic for an official photograph of cultural activities."
+      },
+      "school-events": {
+        "label": "School events",
+        "alt": "Placeholder graphic for an official photograph of school events."
+      }
+    }
+  }
+}
